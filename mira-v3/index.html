@@ -80,7 +80,7 @@
   .plate-band .sub{margin-top:16px;font-size:11px;letter-spacing:.22em;color:rgba(247,240,228,.45)}
 
   /* ── sections: numeral, heading, hairline ── */
-  .sec{position:relative;padding:48px 0 48px}
+  .sec{position:relative;padding:44px 0 46px}
   .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:28px}
   .num{flex:0 0 32px;width:32px;height:32px;border:1px solid rgba(230,193,113,.30);border-radius:50%;
     display:grid;place-items:center;font-size:12.5px;letter-spacing:.02em;color:var(--gold);font-weight:500;line-height:1;padding-bottom:1px;
@@ -100,7 +100,7 @@
     padding-bottom:5px;font-weight:500}
   .map-link svg{width:13px;height:13px;flex:0 0 13px}
 
-  .sec-light{margin:0 calc(var(--pad) * -1);padding:46px var(--pad) 44px;
+  .sec-light{padding:42px 0 42px;
     background:linear-gradient(180deg,#F9F2E8 0%,#F1E6D4 60%,#EADDC8 100%);
     color:#4A0120;border-top:1px solid rgba(230,193,113,.5);border-bottom:1px solid rgba(0,0,0,.12)}
   .sec-light .num{border-color:rgba(107,1,43,.30);color:#8B013A;background:rgba(255,255,255,.4)}
@@ -110,7 +110,7 @@
   .sec-light .item h3{color:#4A0120}
   .sec-light .item p{color:rgba(74,1,32,.76)}
   .sec-light .note{color:rgba(74,1,32,.52)}
-  .sec-dark{margin:0 calc(var(--pad) * -1);padding:50px var(--pad) 54px;
+  .sec-dark{padding:46px 0 50px;
     background:linear-gradient(180deg,rgba(0,0,0,.22),rgba(0,0,0,.42));
     border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
   .row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0;
@@ -155,8 +155,8 @@
   <p class="sub">بموعد مسبق</p>
 </section>
 
-<main class="wrap">
-  <section class="sec sec-light">
+<main>
+  <section class="sec sec-light"><div class="wrap">
     <div class="sec-head rv"><span class="num">٠١</span><h2>الجلسات</h2><span class="rule"></span></div>
     <div class="item rv">
       <h3>فيلر وكونتور الوجه</h3>
@@ -167,18 +167,18 @@
       <p>شد ونضارة للوجه بالهايفو، والنتيجة بتبان من الجلسة الأولى.</p>
     </div>
     <p class="note rv" style="margin-top:22px">التفاصيل والأسعار على التليفون.</p>
-  </section>
+  </div></section>
 
-  <section class="sec">
+  <section class="sec"><div class="wrap">
     <div class="sec-head rv"><span class="num">٠٢</span><h2>المكان</h2><span class="rule"></span></div>
     <p class="addr rv"><b>مدينة نصر</b> — ١٥ شارع عبد الحميد لطفي،<br>خلف السراج مول، آخر مكرم عبيد.</p>
     <a class="map-link rv" href="https://maps.google.com/?q=Mira+Beauty+Clinic+15+Abdel+Hamid+Lutfi+Nasr+City+Cairo" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
       افتحي الموقع على الخريطة
     </a>
-  </section>
+  </div></section>
 
-  <section class="sec sec-dark">
+  <section class="sec sec-dark"><div class="wrap">
     <div class="sec-head rv"><span class="num">٠٣</span><h2>الحجز</h2><span class="rule"></span></div>
     <a class="row rv" href="https://wa.me/201114779999">
       <span><span class="k">واتساب</span><span class="ar">للحجز والاستفسار</span></span>
@@ -197,7 +197,7 @@
       احجزي على واتساب
     </a>
     <p class="note" style="text-align:center">المواعيد بموعد مسبق</p>
-  </section>
+  </div></section>
 </main>
 
 <footer>
