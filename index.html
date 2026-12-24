@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نماذج تصميم</title>
+<meta name="description" content="نماذج تصميم لصفحات محلات: باربرشوب، مركزا تجميل، ومحل حلويات شرقية.">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:#0c0c0c;color:#efe9dd;
+    font-family:'Almarai',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    min-height:100vh;display:flex;flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:100%;max-width:680px;margin:0 auto;padding:56px 22px 40px;flex:1;display:flex;flex-direction:column}
+  .eyebrow{font-size:11px;letter-spacing:.28em;color:#8d8272;text-transform:uppercase;font-weight:400;margin:0 0 18px}
+  h1{font-family:'Amiri',Georgia,serif;font-weight:400;font-size:clamp(34px,9vw,46px);line-height:1.25;margin:0 0 10px;color:#f6f1e6}
+  .sub{margin:0 0 40px;color:#9a9184;font-size:14.5px;line-height:1.9;font-weight:300;max-width:34ch}
+  .rule{height:1px;background:linear-gradient(to left,#c9a24a55,#c9a24a11 70%,transparent);margin:0 0 34px}
+  ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+  li a{display:flex;align-items:baseline;gap:16px;text-decoration:none;color:inherit;padding:20px 4px;border-bottom:1px solid #ffffff0f;transition:background .25s ease,padding .25s ease}
+  li:first-child a{border-top:1px solid #ffffff0f}
+  li a:hover{background:#ffffff06;padding-inline-start:10px}
+  .num{font-family:'Amiri',serif;font-size:13px;color:#c9a24a;min-width:1.6em}
+  .name{font-family:'Amiri',serif;font-size:23px;color:#f2ece0;line-height:1.4;flex:1}
+  .meta{font-size:12px;color:#8d8272;font-weight:300;letter-spacing:.02em;white-space:nowrap}
+  footer{margin-top:auto;padding-top:44px;color:#6d665b;font-size:12px;letter-spacing:.06em}
+  @media (max-width:420px){.meta{display:none}.wrap{padding:44px 20px 32px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Design samples</p>
+    <h1>نماذج تصميم</h1>
+    <p class="sub">أربع صفحات، كل واحدة بفكرة ولون صاحبها. اضغط على الاسم تشوف الصفحة كاملة على الموبايل.</p>
+    <div class="rule"></div>
+    <ul>
+      <li><a href="zain/"><span class="num">٠١</span><span class="name">زين — باربرشوب</span><span class="meta">مصر الجديدة</span></a></li>
+      <li><a href="mira/"><span class="num">٠٢</span><span class="name">ميرا — مركز تجميل</span><span class="meta">مدينة نصر</span></a></li>
+      <li><a href="knafeh/"><span class="num">٠٣</span><span class="name">كيف كنافة على الفحم</span><span class="meta">حلويات شرقية</span></a></li>
+      <li><a href="mas/"><span class="num">٠٤</span><span class="name">M.A.S — بيوتي سنتر</span><span class="meta">قيد التجهيز</span></a></li>
+    </ul>
+    <footer>نموذج تجريبي لعرض التصميم</footer>
+  </div>
+</body>
+</html>
