@@ -29,16 +29,14 @@
   html{scroll-behavior:smooth}
   body{
     margin:0;
-    background:
-      radial-gradient(150% 92% at 50% -14%, #9A0140 0%, #7A0131 26%, #63012A 52%, #4A0120 80%, #320114 100%) fixed,
-      #4A0120;
+    background:linear-gradient(180deg,#9A0140 0%,#8B0138 9%,#7A0131 20%,#6E012C 32%,#63012A 46%,#580126 62%,#4A0120 80%,#3D011A 92%,#320114 100%) fixed,#4A0120;
     color:var(--ivory);
     font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
     font-weight:300;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
   }
-  .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;mix-blend-mode:soft-light;
+  .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.62;mix-blend-mode:soft-light;
     background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E")}
   .veil{position:fixed;inset:0;z-index:1;pointer-events:none;
     background:radial-gradient(125% 72% at 50% 0%,rgba(0,0,0,0) 42%,rgba(22,0,9,.46) 100%)}
@@ -82,7 +80,7 @@
   .plate-band .sub{margin-top:16px;font-size:11px;letter-spacing:.22em;color:rgba(247,240,228,.45)}
 
   /* ── sections: numeral, heading, hairline ── */
-  .sec{position:relative;padding:50px 0 52px}
+  .sec{position:relative;padding:48px 0 48px}
   .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:28px}
   .num{flex:0 0 32px;width:32px;height:32px;border:1px solid rgba(230,193,113,.30);border-radius:50%;
     display:grid;place-items:center;font-size:12.5px;letter-spacing:.02em;color:var(--gold);font-weight:500;line-height:1;padding-bottom:1px;
@@ -102,6 +100,16 @@
     padding-bottom:5px;font-weight:500}
   .map-link svg{width:13px;height:13px;flex:0 0 13px}
 
+  .sec-light{margin:0 calc(var(--pad) * -1);padding:46px var(--pad) 44px;
+    background:linear-gradient(180deg,#F9F2E8 0%,#F1E6D4 60%,#EADDC8 100%);
+    color:#4A0120;border-top:1px solid rgba(230,193,113,.5);border-bottom:1px solid rgba(0,0,0,.12)}
+  .sec-light .num{border-color:rgba(107,1,43,.30);color:#8B013A;background:rgba(255,255,255,.4)}
+  .sec-light h2{color:#4A0120}
+  .sec-light .rule{background:linear-gradient(270deg,rgba(107,1,43,.30),rgba(107,1,43,0))}
+  .sec-light .item{border-top-color:rgba(107,1,43,.16)}
+  .sec-light .item h3{color:#4A0120}
+  .sec-light .item p{color:rgba(74,1,32,.76)}
+  .sec-light .note{color:rgba(74,1,32,.52)}
   .sec-dark{margin:0 calc(var(--pad) * -1);padding:50px var(--pad) 54px;
     background:linear-gradient(180deg,rgba(0,0,0,.22),rgba(0,0,0,.42));
     border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
@@ -148,7 +156,7 @@
 </section>
 
 <main class="wrap">
-  <section class="sec">
+  <section class="sec sec-light">
     <div class="sec-head rv"><span class="num">٠١</span><h2>الجلسات</h2><span class="rule"></span></div>
     <div class="item rv">
       <h3>فيلر وكونتور الوجه</h3>
