@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M.A.S Beauty Center — نموذج تصميم</title>
+<meta name="description" content="نموذج صفحة لمركز M.A.S للتجميل: شكل الخدمات والأسعار والمواعيد، والكلام بيتكتب من بيانات المركز.">
+<meta name="theme-color" content="#fdf3f2">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Almarai:wght@300;400;700&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blush:#fdf3f2; --blush-2:#f8e9e6; --rose:#b07a75; --rose-deep:#8d5a55;
+    --ink:#17100f; --muted:#8b7672; --hair:rgba(23,16,15,.14); --hair-2:rgba(176,122,117,.34);
+    --serif:'Amiri',Georgia,serif; --latin:'Cormorant Garamond',Georgia,serif;
+    --sans:'Almarai',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--blush);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .progress{position:fixed;top:0;right:0;height:2px;background:var(--rose);width:0;z-index:60}
+  .bar{position:sticky;top:0;z-index:50;background:rgba(253,243,242,.93);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--hair);display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
+  .bar .mono{width:30px;height:30px;border-radius:50%;border:1px solid var(--rose);display:grid;place-items:center;font-family:var(--latin);font-size:13px;color:var(--rose-deep);background:var(--blush-2)}
+  .bar .wordmark{font-family:var(--latin);font-size:13px;letter-spacing:.34em;text-transform:uppercase}
+  .bar .tag{font-size:10.5px;letter-spacing:.18em;color:var(--rose-deep);border:1px solid var(--hair-2);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .cover{position:relative;padding:30px 22px 0;overflow:hidden;border-bottom:1px solid var(--hair)}
+  .cover .glow{position:absolute;top:-140px;left:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(176,122,117,.28),rgba(176,122,117,0) 66%);pointer-events:none}
+  .issue{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.14em;color:var(--rose-deep);margin:0 0 22px}
+  .issue .line{flex:1;height:1px;background:var(--hair-2)}
+  .disc{position:relative;width:150px;height:150px;border-radius:50%;margin:0 0 -34px auto;background:#fff;border:1px solid var(--hair-2);box-shadow:0 18px 40px -24px rgba(141,90,85,.55);overflow:hidden}
+  .disc img{width:100%;height:100%;object-fit:cover;display:block}
+  .masthead{font-family:var(--latin);font-weight:400;line-height:.84;font-size:clamp(72px,23vw,150px);margin:0;letter-spacing:.01em}
+  .masthead span{color:var(--rose)}
+  .cover-ar{font-family:var(--serif);font-size:clamp(24px,6.6vw,36px);line-height:1.5;margin:6px 0 0}
+  .cover-sub{font-size:13.5px;line-height:2.05;color:var(--muted);max-width:34ch;margin:14px 0 0}
+  .cover-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--hair);margin-top:26px;padding:16px 0 18px}
+  .cover-foot span{font-size:11px;letter-spacing:.1em;color:var(--muted)}
+  .cover-foot b{font-family:var(--latin);font-size:13px;letter-spacing:.26em;font-weight:400;color:var(--rose-deep)}
+  .contents{padding:34px 22px 6px}
+  .contents .kicker{font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin:0 0 18px}
+  .row{border-top:1px solid var(--hair)}
+  .row:last-of-type{border-bottom:1px solid var(--hair)}
+  .row > button{width:100%;background:none;border:0;padding:20px 0;text-align:right;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:start;gap:16px;font-family:inherit;color:inherit}
+  .head{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline}
+  .num{font-family:var(--latin);font-size:15px;color:var(--rose);letter-spacing:.1em;line-height:1.2}
+  .ttl{font-family:var(--serif);font-size:clamp(23px,6.2vw,30px);line-height:1.25}
+  .desc{grid-column:1/-1;font-size:12.5px;line-height:1.95;color:var(--muted);margin:6px 0 0;max-width:38ch}
+  .chev{width:20px;height:20px;position:relative;align-self:center;margin-top:4px;transition:transform .35s cubic-bezier(.4,0,.2,1)}
+  .chev::before,.chev::after{content:"";position:absolute;top:50%;left:50%;width:10px;height:1px;background:var(--rose-deep)}
+  .chev::before{transform:translate(-50%,-50%)}
+  .chev::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+  .row.open .chev{transform:rotate(180deg)}
+  .row.open .chev::after{opacity:0}
+  .panel{overflow:hidden;max-height:0;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
+  .panel-in{padding:2px 0 30px}
+  .note{font-size:11px;letter-spacing:.06em;color:var(--rose-deep);margin:0 0 16px;display:flex;align-items:center;gap:8px}
+  .note::before{content:"";width:16px;height:1px;background:var(--rose)}
+  .t-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:13px 0;border-bottom:1px dotted rgba(23,16,15,.18)}
+  .t-row:first-of-type{border-top:1px solid var(--hair)}
+  .t-name{font-family:var(--serif);font-size:17px;color:rgba(23,16,15,.34)}
+  .t-meta{font-size:11.5px;color:rgba(139,118,114,.9);letter-spacing:.04em}
+  .ledger{border-top:1px solid var(--hair)}
+  .l-row{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:8px;padding:13px 0;border-bottom:1px solid var(--hair)}
+  .l-name{font-size:13px;color:rgba(23,16,15,.4)}
+  .l-lead{border-bottom:1px dotted rgba(23,16,15,.22);transform:translateY(-4px)}
+  .l-price{font-family:var(--latin);font-size:14px;color:var(--rose);letter-spacing:.1em;white-space:nowrap}
+  .week{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair)}
+  .day{background:var(--blush);padding:12px 8px;text-align:center}
+  .day b{display:block;font-family:var(--serif);font-size:14px;font-weight:400;margin-bottom:6px;color:var(--ink)}
+  .day i{font-style:normal;font-size:11px;color:var(--rose);letter-spacing:.08em}
+  .addr{display:grid;gap:1px;background:var(--hair);border:1px solid var(--hair)}
+  .addr div{background:var(--blush);display:grid;grid-template-columns:88px 1fr;gap:10px;padding:12px}
+  .addr span{color:var(--muted);font-size:11.5px;letter-spacing:.06em}
+  .addr b{font-weight:300;color:rgba(23,16,15,.34)}
+  .map{margin-top:12px;height:96px;border:1px solid var(--hair-2);border-radius:10px;position:relative;overflow:hidden;background:repeating-linear-gradient(45deg,rgba(176,122,117,.06) 0 10px,rgba(176,122,117,.02) 10px 20px)}
+  .map::after{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;border-radius:50%;background:var(--rose);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(176,122,117,.16)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .frame{aspect-ratio:3/4;border:1px solid var(--hair-2);border-radius:8px;background:linear-gradient(160deg,rgba(248,233,230,.9),rgba(253,243,242,.4));position:relative;overflow:hidden}
+  .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to top left,transparent 49.4%,rgba(176,122,117,.16) 49.6%,rgba(176,122,117,.16) 50.4%,transparent 50.6%)}
+  .close{margin:30px 22px 0;padding:26px 20px;background:var(--blush-2);border:1px solid var(--hair-2);border-radius:16px}
+  .close p{font-family:var(--serif);font-size:clamp(19px,5.2vw,23px);line-height:1.75;margin:0 0 12px}
+  .close small{display:block;font-size:12px;line-height:2;color:var(--muted)}
+  footer{margin-top:30px;padding:20px 22px 26px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;letter-spacing:.08em;color:var(--muted)}
+  footer .m{font-family:var(--latin);letter-spacing:.3em}
+  @media (min-width:760px){
+    .cover{padding:44px 48px 0}
+    .disc{width:190px;height:190px;margin-bottom:-46px}
+    .contents{padding:46px 48px 6px}
+    .close{margin:36px 48px 0}
+    footer{padding:24px 48px 30px}
+    .bar{padding:14px 48px}
+    .week{grid-template-columns:repeat(7,1fr)}
+    .grid{grid-template-columns:repeat(6,1fr)}
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+
+<div class="bar">
+  <div class="mono">M</div>
+  <div class="wordmark">M·A·S</div>
+  <div class="tag">نموذج تصميم</div>
+</div>
+
+<header class="cover">
+  <div class="glow"></div>
+  <p class="issue"><span>الإصدار الأول</span><span class="line"></span><span>٢٠٢٦</span></p>
+  <div class="disc"><img src="data:image/jpeg;base64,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" alt="M.A.S Beauty Center"></div>
+  <h1 class="masthead">M<span>·</span>A<span>·</span>S</h1>
+  <p class="cover-ar">بيوتي سنتر</p>
+  <p class="cover-sub">بوابتك للجمال. صفحة واحدة، هادية، بتعرض الخدمات والأسعار والمواعيد بشكل يليق بمركز تجميل — والكلام كله بيتكتب من عندكم.</p>
+  <div class="cover-foot">
+    <span>الخدمات · الأسعار · المواعيد · العنوان · الصور</span>
+    <b>M.A.S</b>
+  </div>
+</header>
+
+<main class="contents">
+  <p class="kicker">المحتوى</p>
+
+  <div class="row">
+    <button aria-expanded="false">
+      <span class="head"><span class="num">٠١</span><span class="ttl">الخدمات</span></span>
+      <span class="desc">كل خدمة بسطرها، ومعاها المدة — من غير زحمة ولا كلام زيادة.</span>
+      <span class="chev"></span>
+    </button>
+    <div class="panel"><div class="panel-in">
+      <p class="note">الشكل النهائي للقسم</p>
+      <div class="t-row"><span class="t-name">— — — — — —</span><span class="t-meta">— دقيقة</span></div>
+      <div class="t-row"><span class="t-name">— — — — — — —</span><span class="t-meta">— دقيقة</span></div>
+      <div class="t-row"><span class="t-name">— — — — —</span><span class="t-meta">— دقيقة</span></div>
+      <div class="t-row"><span class="t-name">— — — — — — — —</span><span class="t-meta">— دقيقة</span></div>
+    </div></div>
+  </div>
+
+  <div class="row">
+    <button aria-expanded="false">
+      <span class="head"><span class="num">٠٢</span><span class="ttl">الأسعار</span></span>
+      <span class="desc">سطر لكل خدمة وسعرها جنبها، مقروء من غير ما العميل يسأل.</span>
+      <span class="chev"></span>
+    </button>
+    <div class="panel"><div class="panel-in">
+      <p class="note">الشكل النهائي للقسم — الأرقام بتتكتب من عندكم</p>
+      <div class="ledger">
+        <div class="l-row"><span class="l-price">— ج.م</span><span class="l-lead"></span><span class="l-name">— — — — — —</span></div>
+        <div class="l-row"><span class="l-price">— ج.م</span><span class="l-lead"></span><span class="l-name">— — — — — — —</span></div>
+        <div class="l-row"><span class="l-price">— ج.م</span><span class="l-lead"></span><span class="l-name">— — — — —</span></div>
+        <div class="l-row"><span class="l-price">— ج.م</span><span class="l-lead"></span><span class="l-name">— — — — — — — —</span></div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="row">
+    <button aria-expanded="false">
+      <span class="head"><span class="num">٠٣</span><span class="ttl">المواعيد</span></span>
+      <span class="desc">الأسبوع كله في نظرة واحدة، والحجز على واتساب في نفس اللحظة.</span>
+      <span class="chev"></span>
+    </button>
+    <div class="panel"><div class="panel-in">
+      <p class="note">الشكل النهائي للقسم</p>
+      <div class="week">
+        <div class="day"><b>السبت</b><i>—</i></div>
+        <div class="day"><b>الحد</b><i>—</i></div>
+        <div class="day"><b>الاتنين</b><i>—</i></div>
+        <div class="day"><b>التلات</b><i>—</i></div>
+        <div class="day"><b>الأربع</b><i>—</i></div>
+        <div class="day"><b>الخميس</b><i>—</i></div>
+        <div class="day"><b>الجمعة</b><i>—</i></div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="row">
+    <button aria-expanded="false">
+      <span class="head"><span class="num">٠٤</span><span class="ttl">العنوان</span></span>
+      <span class="desc">الفرع والشارع والعلامة المميزة، عشان العميل يوصلكم من غير مكالمة.</span>
+      <span class="chev"></span>
+    </button>
+    <div class="panel"><div class="panel-in">
+      <p class="note">الشكل النهائي للقسم</p>
+      <div class="addr">
+        <div><span>الفرع</span><b>— — — — —</b></div>
+        <div><span>الشارع</span><b>— — — — — — —</b></div>
+        <div><span>علامة مميزة</span><b>— — — — — —</b></div>
+      </div>
+      <div class="map"></div>
+    </div></div>
+  </div>
+
+  <div class="row">
+    <button aria-expanded="false">
+      <span class="head"><span class="num">٠٥</span><span class="ttl">الصور</span></span>
+      <span class="desc">صور الشغل الحقيقي، شبكة هادية تحت الخدمات — صوركم أنتم.</span>
+      <span class="chev"></span>
+    </button>
+    <div class="panel"><div class="panel-in">
+      <p class="note">الشكل النهائي للقسم</p>
+      <div class="grid">
+        <div class="frame"></div><div class="frame"></div><div class="frame"></div>
+        <div class="frame"></div><div class="frame"></div><div class="frame"></div>
+      </div>
+    </div></div>
+  </div>
+</main>
+
+<section class="close">
+  <p>الصفحة جاهزة، وناقصها كلامكم: الخدمات، الأسعار، المواعيد، والعنوان.</p>
+  <small>ابعتوهم على واتساب والصفحة بتتكمل وتطلع بشكلها النهائي. الصفحة دي نموذج لعرض التصميم فقط، وليست الصفحة الرسمية للمركز.</small>
+</section>
+
+<footer>
+  <span>نموذج تجريبي لعرض التصميم</span>
+  <span class="m">M·A·S</span>
+</footer>
+
+<script>
+  var rows = [].slice.call(document.querySelectorAll('.row'));
+  rows.forEach(function(row){
+    var btn = row.querySelector('button');
+    var panel = row.querySelector('.panel');
+    btn.addEventListener('click', function(){
+      var open = row.classList.contains('open');
+      rows.forEach(function(r){
+        r.classList.remove('open');
+        r.querySelector('button').setAttribute('aria-expanded','false');
+        r.querySelector('.panel').style.maxHeight = '0px';
+      });
+      if(!open){
+        row.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+  var prog = document.getElementById('prog');
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  window.addEventListener('resize', function(){
+    rows.forEach(function(r){
+      if(r.classList.contains('open')){
+        var p = r.querySelector('.panel');
+        p.style.maxHeight = p.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+</body>
+</html>
