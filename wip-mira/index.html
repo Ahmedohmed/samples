@@ -400,7 +400,8 @@
   function onScroll(){
     if(ticking) return; ticking = true;
     requestAnimationFrame(function(){
-      pill.classList.toggle('on', window.scrollY > 520 && !stubInView);
+      var nearBottom = (window.innerHeight + window.scrollY) > (document.documentElement.scrollHeight - 170);
+      pill.classList.toggle('on', window.scrollY > 520 && !stubInView && !nearBottom);
       ticking = false;
     });
   }
