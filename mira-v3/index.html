@@ -80,18 +80,15 @@
   .plate-band .lock span{display:block;margin-top:9px}
   .plate-band .sub{margin-top:16px;font-size:11px;letter-spacing:.22em;color:rgba(247,240,228,.45)}
 
-  /* ── sections riding the spine ── */
-  main{position:relative}
-  main::before{content:"";position:absolute;top:0;bottom:0;right:calc(var(--pad) - 1px);width:1px;
-    background:linear-gradient(180deg,transparent,var(--line-soft) 6%,var(--line-soft) 94%,transparent);z-index:0}
-  .sec{position:relative;padding:58px 30px 58px 0}
-  .sec-head{display:flex;align-items:center;margin-bottom:30px}
-  .num{flex:0 0 34px;width:34px;height:34px;margin-right:-17px;margin-left:14px;
-    border:1px solid rgba(230,193,113,.32);border-radius:50%;
-    display:grid;place-items:center;font-size:10.5px;letter-spacing:.1em;color:var(--gold);font-weight:500;
-    background:#5A0125}
-  .sec-head h2{font-size:clamp(25px,7.2vw,32px)}
-
+  /* ── sections: numeral, heading, hairline ── */
+  .sec{position:relative;padding:50px 0 52px}
+  .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+  .num{flex:0 0 32px;width:32px;height:32px;border:1px solid rgba(230,193,113,.30);border-radius:50%;
+    display:grid;place-items:center;font-size:10.5px;letter-spacing:.06em;color:var(--gold);font-weight:500;
+    background:rgba(255,255,255,.02)}
+  .sec-head h2{font-size:clamp(25px,7.2vw,32px);white-space:nowrap}
+  .sec-head .rule{flex:1;height:1px;background:linear-gradient(270deg,rgba(230,193,113,.22),rgba(230,193,113,0));
+    margin-right:2px}
   .item{padding:24px 0;border-top:1px solid var(--line-soft)}
   .item:first-of-type{border-top:0;padding-top:0}
   .item h3{font-size:20.5px;font-weight:600;margin-bottom:9px}
@@ -148,7 +145,7 @@
 
 <main class="wrap">
   <section class="sec">
-    <div class="sec-head rv"><span class="num">٠١</span><h2>الجلسات</h2></div>
+    <div class="sec-head rv"><span class="num">٠١</span><h2>الجلسات</h2><span class="rule"></span></div>
     <div class="item rv">
       <h3>فيلر وكونتور الوجه</h3>
       <p>تحديد ملامح الوجه وكونتور متكامل بالفيلر، في جلسة واحدة.</p>
@@ -157,11 +154,11 @@
       <h3>هايفو</h3>
       <p>شد ونضارة للوجه بالهايفو، والنتيجة بتبان من الجلسة الأولى.</p>
     </div>
-    <p class="note rv">التفاصيل والأسعار على التليفون.</p>
+    <p class="note rv" style="margin-top:22px">التفاصيل والأسعار على التليفون.</p>
   </section>
 
   <section class="sec">
-    <div class="sec-head rv"><span class="num">٠٢</span><h2>المكان</h2></div>
+    <div class="sec-head rv"><span class="num">٠٢</span><h2>المكان</h2><span class="rule"></span></div>
     <p class="addr rv"><b>مدينة نصر</b> — ١٥ شارع عبد الحميد لطفي،<br>خلف السراج مول، آخر مكرم عبيد.</p>
     <a class="map-link rv" href="https://maps.google.com/?q=Mira+Beauty+Clinic+15+Abdel+Hamid+Lutfi+Nasr+City+Cairo" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
@@ -170,7 +167,7 @@
   </section>
 
   <section class="sec">
-    <div class="sec-head rv"><span class="num">٠٣</span><h2>الحجز</h2></div>
+    <div class="sec-head rv"><span class="num">٠٣</span><h2>الحجز</h2><span class="rule"></span></div>
     <a class="row rv" href="https://wa.me/201114779999">
       <span><span class="k">واتساب</span><span class="ar">للحجز والاستفسار</span></span>
       <span class="v">0111 477 9999</span>
