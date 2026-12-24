@@ -23,7 +23,7 @@
     --line:rgba(42,24,18,.14);
   }
   *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
+  html,body{margin:0;padding:0;overflow-x:hidden}
   body{
     background:
       radial-gradient(120% 70% at 50% -10%, #4a1020 0%, rgba(74,16,32,0) 60%),
@@ -176,18 +176,18 @@
   .maplink svg{width:13px;height:13px;flex:0 0 13px}
 
   /* ---------- perforation + stub ---------- */
-  .perf{position:relative;height:34px;margin:18px -20px 0}
+  .perf{position:relative;height:34px;margin:18px 0 0}
   .perf::before{
     content:"";position:absolute;left:14px;right:14px;top:50%;
     border-top:1.5px dashed rgba(42,24,18,.28);
   }
   .notch{
-    position:absolute;top:50%;width:22px;height:22px;border-radius:50%;
+    position:absolute;top:50%;width:18px;height:18px;border-radius:50%;
     background:radial-gradient(circle at 50% 50%, #22050d 60%, #2a0710 100%);
     transform:translateY(-50%);box-shadow:0 0 0 1px rgba(0,0,0,.25) inset;
   }
-  .notch.l{right:-11px}
-  .notch.r{left:-11px}
+  .notch.l{right:-9px}
+  .notch.r{left:-9px}
 
   .stub{
     position:relative;background:var(--card-2);padding:18px 20px 22px;
@@ -253,7 +253,6 @@
     body{padding:40px 20px 52px}
     h1{font-size:46px}
     .body{padding:30px 26px 4px}
-    .perf{margin-left:-26px;margin-right:-26px}
   }
 </style>
 </head>
@@ -279,7 +278,7 @@
 
     <div class="body">
       <div class="kicker rv"><i></i>مركز تجميل للسيدات · مدينة نصر</div>
-      <h1 class="rv">بطاقة<br>ميعادك.<span class="thin">كل جلسة بوقتها، وكل تفصيلة في وشك بتتعامل معاملة خاصة.</span></h1>
+      <h1 class="rv">بطاقة<br><span style="white-space:nowrap">ميعادك.</span><span class="thin">كل جلسة بوقتها، وكل تفصيلة في وشك بتتعامل معاملة خاصة.</span></h1>
       <p class="lede rv">ميرا بيوتي كلينك، مركز تجميل وعناية متكاملة للسيدات في مدينة نصر. الجلسات بموعد مسبق، عشان الوقت يبقى لكي لوحدك.</p>
 
       <div class="fields rv">
