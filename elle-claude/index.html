@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>elle — صالون تجميل للسيدات في مصر الجديدة</title>
+<meta name="description" content="elle، صالون تجميل للسيدات في ميدان الحجاز بمصر الجديدة. كل يوم من ١١ الصبح لـ ٩ بالليل. للحجز على التليفون 0115 050 1209.">
+<meta name="theme-color" content="#0a0709">
+<link rel="icon" href="https://ahmedohmed.github.io/samples/elle-v7/img/flower.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ee4b97;--night:#0a0709;--white:#f8f1f4;--soft:#bcadb4;--line:#2c2027;--g:36px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night);color-scheme:dark;-webkit-text-size-adjust:100%}
+body{font-family:Alexandria,Tahoma,sans-serif;font-weight:300;font-size:16px;line-height:1.8;color:var(--white);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2{font-weight:200;line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(2.6rem,12.5vw,6rem)}
+h1 span{display:block}
+h2{font-size:clamp(1.8rem,8vw,3.2rem);margin-bottom:28px}
+main{position:relative;z-index:1}
+section{padding:80px var(--g);max-width:760px;margin:auto}
+
+/* the two strokes */
+.s{position:fixed;left:0;top:0;width:0;height:0;background:var(--pink);border-radius:99px;pointer-events:none;z-index:0;display:none}
+.m .s{display:block}
+.seam{display:flex;justify-content:center;gap:7px;height:72px}
+.seam i{width:3px;background:var(--pink);border-radius:3px}
+
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-top:calc(28px + env(safe-area-inset-top));padding-bottom:56px}
+.logo{width:min(150px,40vw);margin-left:0;margin-right:auto}
+.hero .logo{margin:0 auto 0 0}
+.hero p{color:var(--soft);margin:18px 0 28px;max-width:30ch}
+.hero small{display:block;margin-top:14px;font-size:.85rem;color:var(--soft)}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 30px;background:var(--pink);color:var(--night);font:500 1.05rem/1.7 Alexandria,Tahoma,sans-serif;text-decoration:none;border-radius:99px;text-align:center}
+.call:hover{background:var(--white)}
+a:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+
+.face{width:100%;max-width:585px;margin:0 auto;padding-inline:var(--g)}
+.face img{width:100%;aspect-ratio:585/420;object-fit:cover}
+
+ul{list-style:none}
+.srv li{position:relative;padding:30px 26px 30px 0;font-size:clamp(1.3rem,5.8vw,2rem);font-weight:200;line-height:1.7;border-bottom:1px solid var(--line)}
+.srv li::before,.srv li::after{content:"";position:absolute;right:0;top:36px;bottom:36px;width:3px;border-radius:3px;background:var(--pink);transform-origin:bottom;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.srv li::after{right:8px;transition-delay:.12s}
+.m .srv li:not(.in)::before,.m .srv li:not(.in)::after{transform:scaleY(0)}
+
+.place{padding:40px 0 80px}
+.place img{width:100%}
+.sign{aspect-ratio:1600/447;object-fit:cover}
+.shop{max-width:1100px;margin:auto}
+.shop img{aspect-ratio:16/9;object-fit:cover}
+.place figcaption{padding:20px var(--g) 0;color:var(--soft);text-align:center}
+.sign-wrap{max-width:1100px;margin:0 auto 14px}
+
+address{font-style:normal;font-size:clamp(1.15rem,5vw,1.5rem);font-weight:200;line-height:2}
+address span{display:block}
+.block{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.time{font-size:clamp(1.4rem,6.4vw,2.2rem);font-weight:200;line-height:1.7}
+.time span{display:block}
+.days{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:20px;font-size:.9rem;color:var(--soft)}
+.days li{border-right:2px solid var(--pink);padding-right:8px}
+.price{font-size:1.25rem;margin-bottom:20px}
+.num{display:block;width:fit-content;direction:ltr;unicode-bidi:isolate;font-size:clamp(1.9rem,10vw,3.6rem);font-weight:200;line-height:1.5;text-decoration:none;white-space:nowrap;margin-bottom:18px}
+
+.end{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:28px;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+.mark{direction:ltr;display:flex;align-items:baseline;justify-content:center;gap:.045em;font-size:clamp(130px,42vw,280px);font-weight:200;line-height:1}
+.mark i{width:.085em;height:.77em;border-radius:99px;background:var(--pink)}
+.m .mark i{background:transparent}
+.salon{direction:ltr;font-size:1rem;font-weight:500;letter-spacing:.6em;padding-left:.6em;margin-top:-10px}
+
+.bar{position:fixed;z-index:3;bottom:0;left:0;right:0;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:var(--night);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.bar .call{display:flex;max-width:420px;margin:auto;min-height:50px}
+.bar.on{transform:none;visibility:visible}
+
+@media(max-width:359px){:root{--g:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<i class="s" aria-hidden="true"></i><i class="s" aria-hidden="true"></i>
+
+<main>
+<section class="hero" data-k="hero">
+  <img class="logo" src="https://ahmedohmed.github.io/samples/elle-v7/img/flower.png" width="636" height="560" alt="elle SALON">
+  <div>
+    <h1><span>شعرك.</span><span>ميكبك.</span><span>بشرتك.</span></h1>
+    <p>صالون تجميل للسيدات في ميدان الحجاز، مصر الجديدة.</p>
+    <a class="call" href="tel:+201150501209">احجزي على التليفون</a>
+    <small>كل يوم، من ١١ الصبح لـ ٩ بالليل.</small>
+  </div>
+</section>
+
+<div class="face">
+  <img src="https://ahmedohmed.github.io/samples/elle-v7/img/hair.jpg" width="585" height="420" alt="وجه سيدة مغمضة العينين بشعر طويل ناعم، من البوستر على واجهة الصالون">
+</div>
+
+<section data-k="services">
+  <h2>خدماتنا</h2>
+  <ul class="srv">
+    <li>تصفيف شعر احترافي</li>
+    <li>ميكب سواريه ولمسات أنثوية</li>
+    <li>عناية بالبشرة ونضارة</li>
+    <li>خدمات عناية متكاملة</li>
+  </ul>
+</section>
+
+<div class="seam" aria-hidden="true"><i></i><i></i></div>
+
+<section class="place" data-k="place" style="max-width:none">
+  <div class="sign-wrap">
+    <img class="sign" src="https://ahmedohmed.github.io/samples/elle-v7/img/sign.jpg" width="1600" height="447" loading="lazy" alt="يافطة elle SALON المنورة">
+  </div>
+  <figure class="shop">
+    <img src="https://ahmedohmed.github.io/samples/elle-v7/img/fascia.jpg" width="1600" height="900" loading="lazy" alt="واجهة الصالون من الشارع وعلى الباب ELLE Beauty Salon">
+    <figcaption>دي واجهتنا في شارع أمين الشمسي.</figcaption>
+  </figure>
+</section>
+
+<div class="seam" aria-hidden="true"><i></i><i></i></div>
+
+<section data-k="visit">
+  <h2>مستنيينك</h2>
+  <address>
+    <span>٥ شارع أمين الشمسي،</span>
+    <span>متفرع من شارع النزهة،</span>
+    <span>ميدان الحجاز، مصر الجديدة،</span>
+    <span>بجوار صيدلية ميرا مجدي.</span>
+  </address>
+
+  <div class="block">
+    <p class="time"><span>كل يوم،</span><span>من ١١ الصبح لـ ٩ بالليل.</span></p>
+    <ul class="days">
+      <li>السبت</li><li>الأحد</li><li>الاتنين</li><li>التلات</li><li>الأربع</li><li>الخميس</li><li>الجمعة</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <p class="price">الأسعار على التليفون.</p>
+    <a class="num" href="tel:+201150501209">0115 050 1209</a>
+    <a class="call" href="tel:+201150501209">اتصلي دلوقتي</a>
+  </div>
+</section>
+
+<section class="end" data-k="end">
+  <div class="mark" role="img" aria-label="elle"><span aria-hidden="true">e</span><i></i><i></i><span aria-hidden="true">e</span></div>
+  <p class="salon">SALON</p>
+  <a class="call" href="tel:+201150501209">احجزي على التليفون</a>
+</section>
+</main>
+
+<div class="bar"><a class="call" href="tel:+201150501209">اتصلي واحجزي</a></div>
+
+<script>
+(function(){
+  var root=document.documentElement, bar=document.querySelector('.bar');
+  var still=matchMedia('(prefers-reduced-motion: reduce)');
+  var strokes=document.querySelectorAll('.s');
+  var secs=[].slice.call(document.querySelectorAll('[data-k]'));
+  var slots=document.querySelectorAll('.mark i');
+  var queued=false;
+
+  /* each pose: two strokes as [x, y, width, height] */
+  function pose(k,W,H){
+    if(k==='hero')     return [[30,-8,8,H*.46],[12,-8,8,H*.55]];
+    if(k==='services') return [[W-14,H*.08,2,H*.84],[12,H*.08,2,H*.84]];
+    if(k==='place')    return [[W-18,H*.3,6,H*.4],[W-27,H*.36,6,H*.28]];
+    if(k==='visit')    return [[W-14,H*.5,3,H*.52],[12,-8,3,H*.52]];
+    return [].map.call(slots,function(el){
+      var r=el.getBoundingClientRect();return [r.left,r.top,r.width,r.height];
+    });
+  }
+
+  function draw(){
+    queued=false;
+    var W=root.clientWidth, H=innerHeight, y=scrollY, max=root.scrollHeight-H;
+    var end=secs[secs.length-1].getBoundingClientRect();
+    bar.classList.toggle('on', y>H*.7 && end.top>H*.75);
+    root.classList.toggle('m',!still.matches);
+    if(still.matches) return;
+
+    var mids=secs.map(function(s){
+      var r=s.getBoundingClientRect();
+      return Math.min(r.top+y+r.height/2, max+H/2);
+    });
+    mids[0]=H/2;
+    var c=y+H/2, i=0;
+    while(i<secs.length-2 && c>mids[i+1]) i++;
+    var t=Math.max(0,Math.min(1,(c-mids[i])/(mids[i+1]-mids[i]||1)));
+    /* hold each pose, then move; settle exactly at the end */
+    t=Math.max(0,Math.min(1,(t-.15)/.7));
+    t=t*t*(3-2*t);
+    var a=pose(secs[i].dataset.k,W,H), b=pose(secs[i+1].dataset.k,W,H);
+    [].forEach.call(strokes,function(el,n){
+      var v=a[n].map(function(from,j){return from+(b[n][j]-from)*t});
+      el.style.transform='translate('+v[0]+'px,'+v[1]+'px)';
+      el.style.width=v[2]+'px';
+      el.style.height=v[3]+'px';
+    });
+  }
+  function queue(){if(!queued){queued=true;requestAnimationFrame(draw)}}
+
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',queue);
+  addEventListener('load',queue);
+  if(document.fonts) document.fonts.ready.then(queue);
+  if(still.addEventListener) still.addEventListener('change',queue);
+
+  var items=document.querySelectorAll('.srv li');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{rootMargin:'0px 0px -15% 0px'});
+    items.forEach(function(li){io.observe(li)});
+  }else items.forEach(function(li){li.classList.add('in')});
+
+  draw();
+})();
+</script>
+</body>
+</html>
