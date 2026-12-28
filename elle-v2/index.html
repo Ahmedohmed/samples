@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elle Beauty Salon — مصر الجديدة</title>
+<meta name="description" content="Elle Beauty Salon — صالون تجميل في مصر الجديدة، ميدان الحجاز. شعر، ميكب سواريه، وعناية بالبشرة. الحجز على 0115 050 1209.">
+<meta name="theme-color" content="#F8F2E7">
+<meta property="og:title" content="Elle Beauty Salon — مصر الجديدة">
+<meta property="og:description" content="شعر، ميكب سواريه، وعناية بالبشرة. الحجز على 0115 050 1209.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ahmedohmed.github.io/samples/elle-v2/img/door.jpg">
+<script>document.documentElement.className+=" js";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --ink:#1C1114;
+    --ink-2:#241518;
+    --night:#150C0F;
+    --ivory:#F8F2E7;
+    --sand:#EFE2D0;
+    --blush:#E9C9BD;
+    --copper:#AE6440;
+    --copper-lt:#D79A6C;
+    --muted:#6F5C53;
+    --muted-lt:#A9908A;
+    --pad:24px;
+    --maxw:600px;
+    --line:rgba(28,17,20,.13);
+    --line-lt:rgba(248,242,231,.18);
+  }
+  html{-webkit-text-size-adjust:100%}
+  html,body{max-width:100%;overflow-x:clip}
+  body{
+    margin:0;background:var(--ivory);color:var(--ink);
+    font-family:"Alexandria",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-weight:300;font-size:16px;line-height:1.9;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    padding-bottom:0;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.035;
+    background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad);position:relative;z-index:2}
+  h1,h2,h3,p,ul{margin:0}
+  h1{font-size:clamp(26px,7.4vw,33px);font-weight:500;line-height:1.5;letter-spacing:-.005em}
+  h2{font-size:clamp(22px,6.2vw,28px);font-weight:500;line-height:1.4}
+  a{color:inherit;text-decoration:none}
+  .lat{font-family:"Bodoni Moda",Georgia,"Times New Roman",serif;direction:ltr;unicode-bidi:isolate}
+  .label{
+    display:inline-block;font-size:11px;font-weight:400;letter-spacing:0;
+    color:var(--muted);line-height:1.6;
+  }
+  .label.lat{letter-spacing:.22em;text-transform:uppercase;font-size:10.5px}
+  .note{font-size:13px;line-height:1.9;color:var(--muted);font-weight:300}
+
+  /* ---------- reveal ---------- */
+  .js .rv{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .rv{opacity:1;transform:none;transition:none}
+    .cue span{animation:none!important}
+  }
+
+  /* ---------- the arc: the one repeating device ---------- */
+  .arc{display:block;width:30px;height:30px;flex:0 0 auto;color:var(--copper)}
+  .arc path{fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round}
+  .arc circle{fill:currentColor}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;min-height:100svh;display:flex;flex-direction:column;
+    justify-content:space-between;padding:26px 0 26px;overflow:hidden;
+  }
+  .bloom{
+    position:absolute;inset:-18% -40% auto -40%;height:78vh;z-index:0;
+    background:
+      radial-gradient(46% 44% at 74% 26%, #FCEEE0 0%, rgba(252,238,224,0) 72%),
+      radial-gradient(52% 46% at 22% 8%, #F2E0CB 0%, rgba(242,224,203,0) 74%);
+    filter:blur(6px);
+  }
+  .hero-arc{position:absolute;left:-74px;top:96px;width:300px;height:300px;color:var(--copper);opacity:.3;z-index:1}
+  .hero-arc path{fill:none;stroke:currentColor;stroke-width:.8}
+  .hero-arc circle{fill:currentColor}
+
+  .hero-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .hero-mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding-block:26px 8px}
+  .word{
+    font-size:clamp(74px,26.5vw,116px);font-weight:500;line-height:.82;letter-spacing:-.01em;
+    font-variation-settings:"opsz" 14;
+    color:var(--ink);margin-bottom:14px;text-align:right;
+  }
+  .word-rule{width:54px;height:1px;background:var(--copper);opacity:.85;margin:0 0 20px;margin-inline-end:auto}
+  .sub{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:26px;text-align:right}
+  .lede{font-size:15.5px;line-height:1.95;color:#4A3A36;max-width:32ch;margin-top:14px}
+  .hero-addr{margin-top:22px;font-size:13px;color:var(--muted);line-height:1.8}
+  .hero-cta{padding-top:24px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;min-height:58px;padding:14px 20px;border-radius:14px;
+    background:var(--ink);color:var(--ivory);
+    font-size:16px;font-weight:400;letter-spacing:.01em;
+    box-shadow:0 12px 30px -14px rgba(28,17,20,.55);
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .btn:active{transform:translateY(1px);box-shadow:0 6px 18px -12px rgba(28,17,20,.6)}
+  .btn svg{width:17px;height:17px;flex:0 0 auto}
+  .btn b{font-weight:500;letter-spacing:.06em}
+  .hero-cta .note{margin-top:12px;text-align:center;font-size:12.5px}
+
+  /* ---------- sections ---------- */
+  .sec{position:relative;padding:58px 0 60px}
+  .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+  .sec-head h2{flex:1 1 auto}
+  .sec-head .hair{flex:0 1 64px;height:1px;background:var(--line)}
+
+  .sec-services{background:linear-gradient(180deg,#F8F2E7 0%,var(--sand) 34%,var(--sand) 100%)}
+  .svc{list-style:none;padding:0;margin:0}
+  .svc li{
+    display:flex;align-items:center;gap:16px;
+    padding:19px 0;border-top:1px solid var(--line);
+  }
+  .svc li:last-child{border-bottom:1px solid var(--line)}
+  .svc-ic{width:26px;height:26px;flex:0 0 auto;color:var(--copper)}
+  .svc-ic path,.svc-ic line,.svc-ic circle,.svc-ic rect{fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+  .svc-body{flex:1 1 auto;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .svc-name{font-size:16.5px;font-weight:400;line-height:1.6}
+  .svc-tag{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+  .sec-services .note{margin-top:20px}
+
+  .sec-hours{background:linear-gradient(180deg,var(--sand) 0%,#F0DFD2 40%,var(--blush) 100%)}
+  .hours-big{font-size:clamp(21px,6vw,26px);font-weight:400;line-height:1.6;margin-bottom:30px}
+  .hours-big b{font-weight:600}
+  .dayarc{position:relative;margin:6px 0 0;padding-bottom:2px}
+  .dayarc svg{display:block;width:100%;height:auto;overflow:visible}
+  .dayarc path{fill:none;stroke:var(--copper);stroke-width:1.15;opacity:.5}
+  .dayarc .ticks line{stroke:var(--copper);stroke-width:1;opacity:.4}
+  .dayarc circle{fill:var(--copper);opacity:.85}
+  .dayarc .da{position:absolute;bottom:-4px;font-size:11.5px;color:var(--muted);letter-spacing:0}
+  .dayarc .da-r{right:2px}
+  .dayarc .da-l{left:2px}
+  .sec-hours .note{margin-top:26px}
+
+  .sec-place{background:var(--ink);color:var(--ivory);padding-bottom:64px}
+  .sec-place .label{color:var(--muted-lt)}
+  .sec-place .hair{background:var(--line-lt)}
+  .sec-place .arc{color:var(--copper-lt)}
+  .addr{font-style:normal;display:block;margin-top:6px}
+  .addr span{display:block;font-size:clamp(19px,5.4vw,23px);font-weight:300;line-height:1.85;letter-spacing:.005em}
+  .addr span+span{color:#DCCDC5}
+  .landmark{display:flex;align-items:center;gap:9px;margin-top:24px;font-size:13.5px;color:var(--muted-lt)}
+  .landmark svg{width:15px;height:15px;flex:0 0 auto;color:var(--copper-lt)}
+
+  .sec-book{background:linear-gradient(180deg,#170E11 0%,#1A1013 55%,#150C0F 100%);color:var(--ivory);position:relative;overflow:hidden;padding:70px 0 76px}
+  .sec-book::before{
+    content:"";position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);
+    width:min(560px,150%);aspect-ratio:1/1;pointer-events:none;z-index:0;
+    background:radial-gradient(50% 50% at 50% 50%,rgba(174,100,64,.20) 0%,rgba(174,100,64,.06) 45%,rgba(174,100,64,0) 72%);
+  }
+  .book-arc{position:absolute;left:-96px;top:-104px;width:260px;height:260px;color:var(--copper-lt);opacity:.16}
+  .book-arc path{fill:none;stroke:currentColor;stroke-width:.8}
+  .book-arc circle{fill:currentColor}
+  .sec-book .label{color:var(--muted-lt)}
+  .book-h{font-size:clamp(24px,6.8vw,31px);font-weight:400;line-height:1.55;margin:12px 0 28px}
+  .btn-light{background:var(--ivory);color:var(--ink);box-shadow:0 14px 34px -16px rgba(0,0,0,.8)}
+  .sec-book .note{color:#C6B3AC;margin-top:18px;text-align:center;font-size:13px}
+
+  footer{background:var(--night);color:var(--muted-lt);padding:0 0 96px;border-top:1px solid rgba(248,242,231,.09)}
+  .foot-in{padding-top:30px;display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .foot-word{font-size:24px;letter-spacing:-.01em;color:var(--ivory);opacity:.9}
+  .foot-line{font-size:12.5px}
+  .demo{margin-top:18px;font-size:11px;color:#8A7770}
+
+
+  /* ---------- their own photographs ---------- */
+  .shot{margin:0;background:var(--sand);position:relative}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{
+    max-width:var(--maxw);margin:0 auto;padding:13px var(--pad) 0;
+    font-size:12.5px;line-height:1.8;color:var(--muted);
+  }
+  .shot-door{background:var(--ivory);padding-bottom:44px}
+  .shot-band{margin:0}
+  .shot-band figcaption{padding-bottom:0}
+
+  /* ---------- dock ---------- */
+  .dock{
+    position:fixed;inset-inline:0;bottom:0;z-index:40;
+    padding:10px 0 calc(10px + env(safe-area-inset-bottom));
+    background:rgba(248,242,231,.86);
+    backdrop-filter:saturate(140%) blur(14px);
+    -webkit-backdrop-filter:saturate(140%) blur(14px);
+    border-top:1px solid rgba(28,17,20,.10);
+    transform:translateY(112%);transition:transform .45s cubic-bezier(.22,.61,.36,1);
+  }
+  .dock.on{transform:none}
+  .dock-in{display:flex;align-items:center;gap:12px}
+  .dock-num{font-size:15px;font-weight:500;letter-spacing:.06em;color:var(--ink)}
+  .dock-btn{
+    margin-inline-start:auto;display:inline-flex;align-items:center;justify-content:center;
+    min-height:44px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--ivory);
+    font-size:14.5px;font-weight:400;
+  }
+  .dock-btn:active{transform:translateY(1px)}
+  @media (min-width:640px){ .dock{display:none} footer{padding-bottom:40px} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="bloom" aria-hidden="true"></div>
+  <svg class="hero-arc" viewBox="0 0 300 300" aria-hidden="true">
+    <path d="M6 294 A 288 288 0 0 1 294 6"/>
+    <circle cx="294" cy="6" r="3.2"/>
+  </svg>
+
+  <div class="wrap hero-top">
+    <span class="label">مصر الجديدة · القاهرة</span>
+    <span class="label">11 ص — 9 م</span>
+  </div>
+
+  <div class="wrap hero-mid">
+    <p class="word lat">Elle</p>
+    <div class="word-rule" aria-hidden="true"></div>
+    <p class="sub lat">beauty salon</p>
+    <h1>شعر، ميكب،<br>وعناية بالبشرة</h1>
+    <p class="lede">هتوصلي للمظهر المثالي، واليوم يبقى أحلى أيامك.</p>
+    <p class="hero-addr">5 شارع أمين الشمسي، ميدان الحجاز</p>
+  </div>
+
+  <div class="wrap hero-cta">
+    <a class="btn" href="tel:+201150501209" aria-label="اتصال للحجز على 0115 050 1209">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.4 9 3.1c.5-.1 1 .2 1.2.7l1 2.5c.2.4.1.9-.2 1.2L9.6 9a12 12 0 0 0 5.4 5.4l1.5-1.4c.3-.3.8-.4 1.2-.2l2.5 1c.5.2.8.7.7 1.2l-.3 2.4c-.1.7-.7 1.2-1.4 1.2A15.4 15.4 0 0 1 5.4 4.8c0-.7.5-1.3 1.2-1.4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      <span>احجزي على <b class="lat" dir="ltr">0115 050 1209</b></span>
+    </a>
+    <p class="note">الحجز والاستفسار على نفس الرقم</p>
+  </div>
+
+</header>
+
+<figure class="shot shot-door rv">
+  <img src="img/door.jpg" alt="واجهة Elle Beauty Salon في شارع أمين الشمسي" width="1600" height="900" loading="lazy" decoding="async">
+  <figcaption>ده بابنا — 5 شارع أمين الشمسي، ميدان الحجاز.</figcaption>
+</figure>
+
+<main>
+
+  <section class="sec sec-services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <svg class="arc" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 A 28 28 0 0 1 31 3"/><circle cx="31" cy="3" r="1.7"/></svg>
+        <h2>الخدمات</h2>
+        <span class="hair" aria-hidden="true"></span>
+      </div>
+
+      <ul class="svc">
+        <li class="rv">
+          <svg class="svc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17c3.5 0 3.5-9 7-9s3.5 9 7 9 3.5-6 5-6"/></svg>
+          <span class="svc-body">
+            <span class="svc-name">تصفيف شعر احترافي</span>
+            <span class="svc-tag lat">hair</span>
+          </span>
+        </li>
+        <li class="rv">
+          <svg class="svc-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.2" y="12.4" width="7.6" height="9" rx="1.4"/><path d="M9.3 12.4V8.6c0-.7.4-1.3 1.1-1.5l2.6-1c.9-.3 1.8.3 1.8 1.2v5.1"/></svg>
+          <span class="svc-body">
+            <span class="svc-name">ميكب سواريه ولمسات أنثوية</span>
+            <span class="svc-tag lat">makeup</span>
+          </span>
+        </li>
+        <li class="rv">
+          <svg class="svc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c0 0 6.6 7.4 6.6 11.2a6.6 6.6 0 0 1-13.2 0C5.4 10 12 2.6 12 2.6Z"/><path d="M9.4 14.2a2.8 2.8 0 0 0 2.8 2.8"/></svg>
+          <span class="svc-body">
+            <span class="svc-name">عناية بالبشرة ونضارة</span>
+            <span class="svc-tag lat">skin</span>
+          </span>
+        </li>
+        <li class="rv">
+          <svg class="svc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 3.2c.8 5.1 2.6 6.9 7.7 7.7-5.1.8-6.9 2.6-7.7 7.7-.8-5.1-2.6-6.9-7.7-7.7 5.1-.8 6.9-2.6 7.7-7.7Z"/><path d="M5.6 15.6c.3 1.8 1 2.5 2.8 2.8-1.8.3-2.5 1-2.8 2.8-.3-1.8-1-2.5-2.8-2.8 1.8-.3 2.5-1 2.8-2.8Z"/></svg>
+          <span class="svc-body">
+            <span class="svc-name">خدمات عناية متكاملة</span>
+            <span class="svc-tag lat">care</span>
+          </span>
+        </li>
+      </ul>
+
+      <p class="note rv">الأسعار على التليفون.</p>
+    </div>
+  </section>
+
+
+<figure class="shot shot-band">
+  <img src="img/sign.jpg" alt="لافتة Elle Beauty Salon" width="1600" height="447" loading="lazy" decoding="async">
+</figure>
+
+  <section class="sec sec-hours">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <svg class="arc" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 A 28 28 0 0 1 31 3"/><circle cx="31" cy="3" r="1.7"/></svg>
+        <h2>المواعيد</h2>
+        <span class="hair" aria-hidden="true"></span>
+      </div>
+
+      <p class="hours-big rv">من <b>11</b> الصبح لـ <b>9</b> بالليل،<br>كل يوم.</p>
+
+      <div class="dayarc rv"><svg viewBox="0 0 340 176" aria-hidden="true"><path d="M22 158 A 148 148 0 0 1 318 158"/><g class="ticks"><line x1="22.0" y1="158.0" x2="31.0" y2="158.0"/><line x1="29.2" y1="112.3" x2="37.8" y2="115.0"/><line x1="50.3" y1="71.0" x2="57.5" y2="76.3"/><line x1="83.0" y1="38.3" x2="88.3" y2="45.5"/><line x1="124.3" y1="17.2" x2="127.0" y2="25.8"/><line x1="170.0" y1="10.0" x2="170.0" y2="19.0"/><line x1="215.7" y1="17.2" x2="213.0" y2="25.8"/><line x1="257.0" y1="38.3" x2="251.7" y2="45.5"/><line x1="289.7" y1="71.0" x2="282.5" y2="76.3"/><line x1="310.8" y1="112.3" x2="302.2" y2="115.0"/><line x1="318.0" y1="158.0" x2="309.0" y2="158.0"/></g><circle cx="170" cy="10" r="3"/></svg><span class="da da-r">11 الصبح</span><span class="da da-l">9 بالليل</span></div>
+
+
+      <p class="note rv">الحجز قبل المجيء بالتليفون.</p>
+    </div>
+  </section>
+
+  <section class="sec sec-place">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <svg class="arc" viewBox="0 0 34 34" aria-hidden="true"><path d="M3 31 A 28 28 0 0 1 31 3"/><circle cx="31" cy="3" r="1.7"/></svg>
+        <h2>المكان</h2>
+        <span class="hair" aria-hidden="true"></span>
+      </div>
+
+      <address class="addr rv">
+        <span>5 شارع أمين الشمسي</span>
+        <span>متفرع من شارع النزهة، ميدان الحجاز</span>
+        <span>مصر الجديدة، القاهرة</span>
+      </address>
+
+      <p class="landmark rv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+        بجوار صيدلية ميرا مجدي
+      </p>
+    </div>
+  </section>
+
+  <section class="sec sec-book">
+    <svg class="book-arc" viewBox="0 0 300 300" aria-hidden="true">
+      <path d="M6 294 A 288 288 0 0 1 294 6"/><circle cx="294" cy="6" r="3"/>
+    </svg>
+    <div class="wrap">
+      <span class="label rv">الحجز</span>
+      <h2 class="book-h rv">مكالمة واحدة،<br>وميعادك محجوز.</h2>
+      <a class="btn btn-light rv" href="tel:+201150501209" aria-label="اتصال للحجز على 0115 050 1209">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.4 9 3.1c.5-.1 1 .2 1.2.7l1 2.5c.2.4.1.9-.2 1.2L9.6 9a12 12 0 0 0 5.4 5.4l1.5-1.4c.3-.3.8-.4 1.2-.2l2.5 1c.5.2.8.7.7 1.2l-.3 2.4c-.1.7-.7 1.2-1.4 1.2A15.4 15.4 0 0 1 5.4 4.8c0-.7.5-1.3 1.2-1.4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        <b class="lat" dir="ltr">0115 050 1209</b>
+      </a>
+      <p class="note rv">من 11 الصبح لـ 9 بالليل — 5 شارع أمين الشمسي، ميدان الحجاز</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span class="foot-word lat">Elle</span>
+    <span class="foot-line">مصر الجديدة · <bdi dir="ltr">0115 050 1209</bdi></span>
+  </div>
+  <div class="wrap">
+    <p class="demo">نموذج تجريبي لعرض التصميم</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <div class="wrap dock-in">
+    <span class="dock-num lat" dir="ltr">0115 050 1209</span>
+    <a class="dock-btn" href="tel:+201150501209">اتصال</a>
+  </div>
+</div>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.rv');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, {rootMargin:'0px 0px -10% 0px', threshold:0.06});
+      els.forEach(function(el){ io.observe(el); });
+    } else {
+      els.forEach(function(el){ el.classList.add('in'); });
+    }
+
+    var dock = document.getElementById('dock');
+    var hero = document.querySelector('.hero');
+    function onScroll(){
+      var h = hero ? hero.offsetHeight : 600;
+      if (window.scrollY > h * 0.7) { dock.classList.add('on'); }
+      else { dock.classList.remove('on'); }
+    }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+</script>
+</body>
+</html>
