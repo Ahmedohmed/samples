@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تيتانيوم بلس · ساونا وبخار وجاكوزي — فرع السيدات، مدينة نصر</title>
+<meta name="description" content="تيتانيوم بلس، فرع السيدات في مدينة نصر. ساونا، بخار، جاكوزي وبسين جوّه النادي، وكلاسات ونوتريشن. المنطقة العاشرة والمنطقة التاسعة.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0A0C;
+    --ink-2:#100E13;
+    --surface:#16131A;
+    --bone:#EFE9DF;
+    --muted:#A69C8F;
+    --line:rgba(239,233,223,.14);
+    --ember:#C98A5B;
+    --aqua:#7FA9B8;
+    --pad:22px;
+    --serif:"Amiri",Georgia,serif;
+    --sans:"Almarai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--ink);color:var(--bone);
+    font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.85;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;font-weight:400;font-family:var(--serif);line-height:1.25}
+  p{margin:0}
+  .wrap{width:100%;max-width:620px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- micro type ---------- */
+  .kicker{
+    font-family:var(--sans);font-weight:400;font-size:11.5px;letter-spacing:0;
+    color:var(--muted);
+  }
+  .kicker--lat{font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+  .kicker .dot{display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--ember);vertical-align:middle;margin:0 8px 2px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+  .hero__media{position:absolute;inset:0;z-index:0}
+  .hero__media img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+  .hero__media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(120% 70% at 50% 0%,rgba(10,10,12,.55) 0%,rgba(10,10,12,.05) 45%,rgba(10,10,12,.9) 100%),
+      linear-gradient(to top,var(--ink) 2%,rgba(10,10,12,.72) 26%,rgba(10,10,12,.12) 62%,rgba(10,10,12,.5) 100%);
+  }
+  .hero__fog{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background:
+      radial-gradient(45% 30% at 30% 62%,rgba(201,138,91,.16),transparent 70%),
+      radial-gradient(50% 34% at 72% 78%,rgba(127,169,184,.14),transparent 72%);
+    animation:fog 26s ease-in-out infinite alternate}
+  @keyframes fog{
+    0%{transform:translate3d(0,0,0) scale(1)}
+    100%{transform:translate3d(-3%,-2%,0) scale(1.08)}
+  }
+  @media (prefers-reduced-motion:reduce){.hero__fog{animation:none}}
+  .hero__top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:20px var(--pad) 0}
+  .brand{display:flex;flex-direction:column;line-height:1.1}
+  .brand__lat{font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.34em;color:var(--bone)}
+  .brand__ar{font-family:var(--serif);font-size:12px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+  .hero__tag{font-size:10px;letter-spacing:.2em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+  .hero__body{position:relative;z-index:1;padding:0 var(--pad) 30px}
+  .hero h1{font-size:clamp(38px,12.5vw,54px);line-height:1.12;letter-spacing:-.01em;margin:14px 0 0}
+  .hero h1 em{font-style:normal;color:var(--ember)}
+  .hero__sub{margin-top:16px;max-width:34ch;color:#D8D0C4;font-size:14.5px;line-height:1.95}
+  .hero__cta{display:flex;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;border-radius:999px;
+    padding:15px 24px;font-family:var(--sans);font-weight:700;font-size:14px;
+    background:var(--bone);color:#12100E;border:1px solid transparent;
+  }
+  .btn--ghost{background:transparent;color:var(--bone);border-color:rgba(239,233,223,.34);font-weight:400}
+  .btn__num{direction:ltr;font-weight:700;letter-spacing:.02em}
+  .hero__cue{position:relative;z-index:1;display:flex;justify-content:center;padding:0 0 10px}
+  .hero__cue span{display:block;width:1px;height:38px;background:linear-gradient(to bottom,rgba(239,233,223,0),rgba(239,233,223,.45))}
+  .hero__foot{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px var(--pad) calc(20px + env(safe-area-inset-bottom));border-top:1px solid rgba(239,233,223,.12);font-size:11.5px;color:var(--muted);letter-spacing:0}
+
+  /* ---------- intro ---------- */
+  .intro{padding-top:64px;padding-bottom:8px;text-align:center}
+  .intro h2{font-size:clamp(26px,8vw,34px);line-height:1.4;margin-top:16px}
+  .intro p{margin:18px auto 0;max-width:36ch;color:var(--muted);font-size:14.5px}
+  .rule{width:36px;height:1px;background:var(--ember);margin:34px auto 0;opacity:.9}
+
+  /* ---------- ritual ---------- */
+  .ritual{position:relative;padding-top:54px;padding-bottom:20px}
+  .ritual__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+  .ritual__head h2{font-size:20px}
+  .stage{position:relative;padding:34px 0 6px}
+  .stage__no{
+    font-family:var(--serif);font-size:13px;color:var(--ember);letter-spacing:.14em;
+    display:flex;align-items:center;gap:12px;
+  }
+  .stage__no::after{content:"";height:1px;flex:1;background:var(--line)}
+  .stage h3{font-size:clamp(28px,9vw,38px);margin:10px 0 0}
+  .stage p{margin-top:12px;color:var(--muted);font-size:14.5px;max-width:36ch}
+  .stage figure{margin:26px 0 0}
+  .stage figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+  .stage figcaption{margin-top:10px;font-size:11.5px;letter-spacing:0;color:#7C7367}
+
+  /* ---------- pool ---------- */
+  .pool{margin-top:46px}
+  .pool figure{margin:0}
+  .pool img{width:100%;aspect-ratio:8/5;object-fit:cover}
+  .pool figcaption{padding-top:12px;font-size:12.5px;color:var(--muted)}
+
+  /* ---------- services ---------- */
+  .services{padding-top:58px;padding-bottom:10px}
+  .services h2{font-size:clamp(24px,7.5vw,30px);margin-top:14px;max-width:22ch}
+  .services ul{list-style:none;margin:26px 0 0;padding:0}
+  .services li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-size:14px}
+  .services li span:last-child{color:var(--muted);font-size:12.5px;letter-spacing:0}
+
+  /* ---------- branches ---------- */
+  .branches{padding-top:44px;padding-bottom:10px}
+  .branches h2{font-size:clamp(24px,7.5vw,30px);margin-top:14px}
+  .branch{border-top:1px solid var(--line);padding:22px 0}
+  .branch:first-of-type{margin-top:26px}
+  .branch__top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .branch h3{font-size:19px;font-family:var(--sans);font-weight:700;letter-spacing:.01em}
+  .branch__kind{font-size:11px;letter-spacing:0;color:var(--ember);white-space:nowrap}
+  .branch p{margin-top:8px;color:var(--muted);font-size:13.5px;line-height:1.9}
+  .branch a.call{display:inline-block;margin-top:14px;font-size:14.5px;font-weight:700;direction:ltr;color:var(--bone)}
+  .branch a.call{border-bottom:1px solid rgba(201,138,91,.5);padding-bottom:3px}
+  .note{margin-top:8px;color:#7C7367;font-size:12px}
+
+  /* ---------- book ---------- */
+  .book{margin-top:56px;background:linear-gradient(180deg,#151218,#0C0B0F);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:60px 0}
+  .book h2{font-size:clamp(28px,9vw,38px);line-height:1.35;margin-top:14px}
+  .book__num{display:block;margin-top:22px;font-family:var(--sans);font-weight:700;font-size:clamp(26px,8.6vw,34px);direction:ltr;letter-spacing:.02em;color:var(--bone)}
+  .book .btn{margin-top:26px;width:100%;justify-content:center;background:var(--ember);color:#17110B}
+  .book p.small{margin-top:18px;color:var(--muted);font-size:12.5px;line-height:1.9}
+
+  footer{padding:34px 0 40px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+  footer .brand__lat{font-size:11px;letter-spacing:.3em}
+  footer p{font-size:11.5px;color:#6E665B;letter-spacing:0}
+
+  /* ---------- reveal ---------- */
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,.61,.36,1)}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .js .rv{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="hero">
+  <div class="hero__media">
+    <img src="img/hero.jpg" alt="الجاكوزي في تيتانيوم بلس، فرع السيدات" fetchpriority="high">
+  </div>
+
+  <div class="hero__fog" aria-hidden="true"></div>
+
+  <div class="hero__top">
+    <div class="brand">
+      <span class="brand__lat">TITANIUM PLUS</span>
+      <span class="brand__ar">فرع السيدات · مدينة نصر</span>
+    </div>
+    <span class="hero__tag">LADIES ONLY</span>
+  </div>
+
+  <div class="hero__body">
+    <p class="kicker">ساونا <span class="dot"></span> بخار <span class="dot"></span> جاكوزي <span class="dot"></span> ميّة</p>
+    <h1>حرارة، بخار،<br>و<em>ميّة</em>.</h1>
+    <p class="hero__sub">السبا كامل جوّه فرع السيدات: ساونا خشب، غرفة بخار، جاكوزي، وبسين مغطى — على بُعد خطوتين من صالة التمرين.</p>
+    <div class="hero__cta">
+      <a class="btn" href="tel:+201286801094"><span class="btn__num">0128 680 1094</span></a>
+      <a class="btn btn--ghost" href="#branches">الفروع</a>
+    </div>
+  </div>
+
+  <div class="hero__cue" aria-hidden="true"><span></span></div>
+
+  <div class="hero__foot">
+    <span>يوميًا من ٦ الصبح لـ ٢ بالليل</span>
+    <span>المنطقة العاشرة · مدينة نصر</span>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap rv">
+    <p class="kicker">الهدوء جزء من التمرين</p>
+    <h2>مش كل يوم تخرجي من الجيم<br>وانتِ لسه مش مرتاحة.</h2>
+    <p>تيتانيوم بلس بنى السبا جوّه النادي نفسه، مش في مكان تاني. تتمرّني، وبعدها تعدّي على الساونا أو البخار أو الجاكوزي، وتخرجي واليوم كلّه وراكِ.</p>
+    <div class="rule"></div>
+  </section>
+
+  <section class="ritual wrap">
+    <div class="ritual__head rv">
+      <h2>الطقس</h2>
+      <span class="kicker">ثلاث مراحل</span>
+    </div>
+
+    <article class="stage rv">
+      <p class="stage__no">٠١</p>
+      <h3>الساونا</h3>
+      <p>خشب دافيء وإضاءة خفيفة، والقعدة اللي بتفصلك عن يومك كله. تخرجي منها جسمك سايب ودمك ماشي.</p>
+      <figure>
+        <img src="img/sauna.jpg" alt="الساونا الخشبية في تيتانيوم بلس" loading="lazy">
+        <figcaption>الساونا · المنطقة العاشرة</figcaption>
+      </figure>
+    </article>
+
+    <article class="stage rv">
+      <p class="stage__no">٠٢</p>
+      <h3>البخار</h3>
+      <p>غرفة بخار كاملة التجهيز، بتبلّط أزرق وهدوء. جسمك يهدى قبل ما تبدأي، وبعد ما تخلصي كمان.</p>
+      <figure>
+        <img src="img/steam.jpg" alt="غرفة البخار بتبلّط أزرق في تيتانيوم بلس" loading="lazy">
+        <figcaption>غرفة البخار · المنطقة العاشرة</figcaption>
+      </figure>
+    </article>
+
+    <article class="stage rv">
+      <p class="stage__no">٠٣</p>
+      <h3>الجاكوزي</h3>
+      <p>ميّة دافية وإضاءة هادية، بعيد عن صوت الأجهزة. أحلى حاجة بعد تمرين طويل أو يوم طويل.</p>
+      <figure>
+        <img src="img/jac.jpg" alt="الجاكوزي في تيتانيوم بلس" loading="lazy">
+        <figcaption>الجاكوزي · المنطقة العاشرة</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <section class="pool">
+    <figure class="rv">
+      <img src="img/pool.jpg" alt="حمام السباحة المغطى في تيتانيوم بلس" loading="lazy">
+      <figcaption class="wrap">والبسين مغطى جوّه النادي · بإضاءة زرقاء وسقف عالي</figcaption>
+    </figure>
+  </section>
+
+  <section class="services wrap rv">
+    <p class="kicker">ومع السبا</p>
+    <h2>التمرين اللي جنبه.</h2>
+    <ul>
+      <li><span>كلاسات هاوسة وزومبا وبيللي دانس</span><span>مع كباتن النادي</span></li>
+      <li><span>نوتريشن ومتابعة</span><span>حسب الاشتراك</span></li>
+      <li><span>لوكرز ودُش</span><span>داخل الفرع</span></li>
+      <li><span>الفرع للسيدات فقط</span><span>خصوصية تامة</span></li>
+    </ul>
+  </section>
+
+  <section class="branches wrap" id="branches">
+    <div class="rv">
+      <p class="kicker">فروع مدينة نصر</p>
+      <h2>اختاري الأقرب.</h2>
+    </div>
+
+    <div class="branch rv">
+      <div class="branch__top">
+        <h3>المنطقة العاشرة</h3>
+        <span class="branch__kind">سيدات فقط</span>
+      </div>
+      <p>٢٤ شارع متولي الشعراوي، بجوار بنزينة الطاقة، أمام أولاد رجب — المنطقة العاشرة، مدينة نصر.</p>
+      <a class="call" href="tel:+201286801094">0128 680 1094</a>
+    </div>
+
+    <div class="branch rv">
+      <div class="branch__top">
+        <h3>المنطقة التاسعة</h3>
+        <span class="branch__kind">سيدات فقط</span>
+      </div>
+      <p>شارع إسماعيل وهبة، بلوك ٩، عمارة ٢٣، خلف بيتزا ماستر — المنطقة التاسعة، مدينة نصر.</p>
+      <a class="call" href="tel:+201030313979">0103 031 3979</a>
+    </div>
+
+    <div class="branch rv">
+      <div class="branch__top">
+        <h3>The Guard</h3>
+        <span class="branch__kind" style="color:var(--muted)">مختلط</span>
+      </div>
+      <p>الفرع المختلط، للتمرين مع العيلة أو الأصحاب.</p>
+      <a class="call" href="tel:+201284060223">0128 406 0223</a>
+    </div>
+
+    <p class="note rv">المواعيد: يوميًا من ٦ الصبح لـ ٢ بالليل.</p>
+  </section>
+
+  <section class="book">
+    <div class="wrap rv">
+      <p class="kicker">الحجز</p>
+      <h2>احجزي ساعة لنفسك،<br>وابدأي من بكره.</h2>
+      <a class="book__num" href="tel:+201286801094">0128 680 1094</a>
+      <a class="btn" href="tel:+201286801094">اتصلي واحجزي</a>
+      <p class="small">الأسعار والاشتراك على التليفون — الفرع بيقولك الباقات المتاحة والمواعيد الهادية.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="brand">
+    <span class="brand__lat">TITANIUM PLUS</span>
+  </div>
+  <p>نموذج تجريبي لعرض التصميم</p>
+</footer>
+
+<script>
+(function(){
+  var rv = document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){ rv.forEach(function(e){e.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -12% 0px',threshold:.12});
+  rv.forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>
