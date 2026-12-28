@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>elle — من ١١ الصبح</title>
+<meta name="theme-color" content="#ffdbe7">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;500&display=swap" rel="stylesheet">
+<style>
+:root{--p:#ee4b97;--n:#0a0709;--w:#f8f1f4;--s:#bcadb4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--n);color-scheme:dark}
+body{font:300 16px/1.8 Alexandria,Tahoma,sans-serif;color:var(--w);overflow-x:clip;text-align:center}
+img{display:block;width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--w);outline-offset:4px}
+h1,h2{font-weight:200;line-height:1.5;text-wrap:balance}
+h1{font-size:clamp(2rem,9.5vw,4rem)}
+h2{font-size:clamp(1.8rem,8vw,3rem)}
+.bar,.door i{display:none}
+ 
+/* المشهد الأول */
+.win{max-width:640px;margin:auto}
+.win img{aspect-ratio:585/420;object-fit:cover}
+.open .txt{padding:28px 20px 60px}
+.open .txt p{color:var(--s)}
+.eleven,.hint{display:none}
+.m .open{height:300svh}
+.m .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.m .win{position:absolute;left:0;right:0;top:9%;height:57%}
+.m .win img{height:100%}
+.m .bar{display:block;position:absolute;left:0;top:0;background:var(--p);border-radius:99px;z-index:2}
+.m .open .txt{position:absolute;left:0;right:0;top:68%;padding:0 20px}
+.m .eleven{display:block;position:absolute;left:0;right:0;top:76%;font-size:1.5rem;font-weight:200}
+.m .hint{display:block;position:absolute;left:0;right:0;bottom:20px;color:var(--s);font-size:.85rem}
+ 
+/* الخدمات: حلقة 3D */
+.ring figure{position:relative;width:min(72vw,360px,44svh);aspect-ratio:2/3;margin:20px auto;border-inline:5px solid var(--p);overflow:hidden;background:var(--n)}
+.ring img{height:100%;object-fit:cover}
+.ring figcaption{position:absolute;inset:auto 0 0;padding:60px 14px 18px;background:linear-gradient(transparent,var(--n) 75%);font-size:1.35rem;line-height:1.7}
+.serv small{color:var(--s)}
+.m .serv{height:440svh}
+.m .serv .pin{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;perspective:1100px}
+.m .ring{position:relative;width:min(72vw,360px,44svh);aspect-ratio:2/3;transform-style:preserve-3d}
+.m .ring figure{position:absolute;inset:0;margin:0;width:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+ 
+/* عمق */
+.m .open .pin{perspective:800px}
+.m .open .bar{border-radius:0;transform-style:preserve-3d}
+.bar::before,.bar::after{content:"";position:absolute;top:0;bottom:0;width:100%;background:#8f1f55}
+.bar::before{left:100%;transform-origin:left;transform:rotateY(90deg)}
+.bar::after{right:100%;transform-origin:right;transform:rotateY(-90deg);background:#ff86bd}
+.shop,.end{perspective:900px}
+.m .door,.m .mark{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .25s}
+.mark span{text-shadow:1px 1px #c9bdc3,2px 2px #a8989f,3px 3px #87747d,4px 4px #66525c,5px 5px #45343d,10px 14px 24px #000}
+.mark i{box-shadow:1px 1px #c4387a,3px 3px #a32c65,5px 5px #7d1f4c,0 0 34px #ee4b9788!important}
+ 
+/* المحل */
+.shop{padding:90px 0}
+.sign{aspect-ratio:1600/447;object-fit:cover;max-width:1100px;margin:auto}
+.m .sign{filter:brightness(.1) saturate(0)}
+.m .sign.on{animation:neon 1.6s forwards}
+@keyframes neon{10%,30%{filter:brightness(1)}20%,45%{filter:brightness(.15)}60%,100%{filter:none}}
+.door{position:relative;max-width:1100px;margin:14px auto 0}
+.door img{aspect-ratio:16/9;object-fit:cover}
+.m .door img{clip-path:inset(0 50%);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}
+.m .door i{display:block;position:absolute;top:-18px;bottom:-18px;width:5px;margin-left:-2px;left:50%;background:var(--p);border-radius:9px;transition:left 1.4s cubic-bezier(.7,0,.2,1)}
+.m .door.on img{clip-path:inset(0)}
+.m .door.on i:first-of-type{left:4px}
+.m .door.on i:last-of-type{left:calc(100% - 4px)}
+ 
+/* المواعيد والعنوان */
+.info{padding:70px 24px;max-width:640px;margin:auto}
+.day{display:flex;justify-content:space-between;height:120px;margin:36px 0 10px}
+.day b{width:6px;border-radius:9px;background:#3a2430}
+.day b.lit{background:var(--p);box-shadow:0 0 18px var(--p)}
+.ends{display:flex;justify-content:space-between;color:var(--s)}
+address{font-style:normal;font-size:1.25rem;font-weight:200;line-height:2.1;margin:70px 0}
+address span{display:block}
+.call{display:inline-block;background:var(--p);color:var(--n);font-weight:500;padding:13px 32px;border-radius:99px;line-height:1.7}
+.num{display:block;width:fit-content;margin:8px auto 22px;direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-size:clamp(2rem,10vw,3.4rem);font-weight:200}
+ 
+/* النهاية */
+.end{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding-bottom:40px;overflow:hidden}
+.mark{direction:ltr;display:flex;align-items:baseline;gap:.045em;font-size:clamp(130px,42vw,280px);font-weight:200;line-height:1}
+.mark i{width:.085em;height:.77em;border-radius:99px;background:var(--p);box-shadow:0 0 30px #ee4b9788}
+.m .mark i{transform:translateY(-100vh);transition:transform 1s cubic-bezier(.3,1.25,.5,1)}
+.m .mark i:last-of-type{transition-delay:.18s}
+.m .end.on .mark i{transform:none}
+.salon{direction:ltr;letter-spacing:.6em;padding-left:.6em;font-weight:500}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+ 
+.intro{display:none}
+.m .intro{display:block;position:fixed;inset:0;z-index:9;background:var(--n);pointer-events:none;animation:gone .8s 1.7s forwards}
+.intro i{position:absolute;top:24%;height:46%;width:24px;left:calc(50% - 34px);background:var(--p);box-shadow:0 0 50px var(--p);transform-origin:bottom;transform:scaleY(0);animation:draw .9s .2s cubic-bezier(.7,0,.2,1) forwards}
+.intro i+i{left:calc(50% + 10px);animation-delay:.5s}
+@keyframes draw{to{transform:none}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+.float{position:fixed;z-index:8;bottom:calc(14px + env(safe-area-inset-bottom));left:14px;box-shadow:0 6px 24px #000a;transition:opacity .3s,visibility .3s}
+.float.off{opacity:0;visibility:hidden}
+h1{line-height:1.35}
+.m .open .txt{top:67.5%}
+.m .open .txt h1{font-size:clamp(1.5rem,min(8vw,4.6svh),3rem)}
+ 
+/* يوم كامل: من ١١ الصبح لـ ٩ بالليل */
+:root{--n:#16020f;--w:#ffe4ee;--s:#d9a9c1;--p:#ec3a8c}
+.open,.serv,.shop,.info,.end{color:var(--w)}
+.open{--n:#ffdbe7;--w:#3b0824;--s:#7d3a5c;background:var(--n)}
+.serv{--n:#ec3a8c;--w:#2b0519;--s:#2b0519;--p:#ffe4ee;background:linear-gradient(#ffdbe7,var(--n) 150px)}
+.shop{--n:#a81459;--p:#ff9cc8;background:linear-gradient(#ec3a8c,var(--n) 150px);padding-top:140px}
+.info{--n:#4a0a35;--p:#ff5aa5;max-width:none;padding-top:120px;background:linear-gradient(#a81459,var(--n) 150px)}
+.end{background:linear-gradient(#4a0a35,#16020f 45%)}
+.info>*{max-width:600px;margin-left:auto;margin-right:auto}
+.info .num,.info .call{width:fit-content;display:block}
+.info address{margin-top:70px;margin-bottom:70px}
+.day b{background:#7a3361}
+.call{background:var(--w);color:var(--n)}
+.call:hover{filter:brightness(1.1)}
+.float{background:#2b0519;color:#ffe4ee;border:2px solid #ffe4ee}
+.ring figcaption{color:#ffe4ee;background:linear-gradient(transparent,#2b0519 75%)}
+</style>
+</head>
+<body>
+<div class="intro" aria-hidden="true"><i></i><i></i></div>
+<section class="open">
+  <div class="pin">
+    <div class="win"><img src="https://ahmedohmed.github.io/samples/elle-v7/img/hair.jpg" alt="وجه سيدة بشعر طويل ناعم من واجهة الصالون"></div>
+    <i class="bar" aria-hidden="true"></i><i class="bar" aria-hidden="true"></i>
+    <p class="eleven">الساعة ١١</p>
+    <div class="txt">
+      <h1>شعرك.<br>ميكبك.<br>بشرتك.</h1>
+      <p>صالون تجميل للسيدات في مصر الجديدة</p>
+    </div>
+    <p class="hint">انزلي وافتحي</p>
+  </div>
+</section>
+ 
+<section class="serv" aria-label="خدماتنا">
+<div class="pin"><div class="ring">
+<figure><img src="https://ahmedohmed.github.io/samples/elle-v7/img/hair.jpg" alt="شعر طويل ناعم" loading="lazy"><figcaption>تصفيف شعر احترافي</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1709477542149-f4e0e21d590b?fm=jpg&amp;q=72&amp;w=900&amp;auto=format&amp;fit=crop" alt="ميكب بالفرشة، صورة تعبيرية" loading="lazy"><figcaption>ميكب سواريه ولمسات أنثوية</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1683408640631-2c99fff964d7?fm=jpg&amp;q=72&amp;w=900&amp;auto=format&amp;fit=crop" alt="سيدة مغمضة العينين، صورة تعبيرية" loading="lazy"><figcaption>عناية بالبشرة ونضارة</figcaption></figure>
+<figure><img src="https://ahmedohmed.github.io/samples/elle-v7/img/fascia.jpg" alt="واجهة الصالون" loading="lazy"><figcaption>خدمات عناية متكاملة</figcaption></figure>
+</div><small>بعض الصور تعبيرية</small></div>
+</section>
+ 
+<section class="shop">
+  <img class="sign watch" src="https://ahmedohmed.github.io/samples/elle-v7/img/sign.jpg" alt="يافطة elle SALON">
+  <div class="door watch">
+    <img src="https://ahmedohmed.github.io/samples/elle-v7/img/fascia.jpg" alt="واجهة الصالون من الشارع">
+    <i></i><i></i>
+  </div>
+</section>
+ 
+<section class="info">
+  <h2 id="now">كل يوم</h2>
+  <div class="day" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+  <div class="ends"><span>١١ الصبح</span><span>٩ بالليل</span></div>
+  <p>السبت، الأحد، الاتنين، التلات، الأربع، الخميس، الجمعة</p>
+  <address>
+    <span>٥ شارع أمين الشمسي،</span>
+    <span>متفرع من شارع النزهة،</span>
+    <span>ميدان الحجاز، مصر الجديدة،</span>
+    <span>بجوار صيدلية ميرا مجدي.</span>
+  </address>
+  <p>الأسعار على التليفون.</p>
+  <a class="num" href="tel:+201150501209">0115 050 1209</a>
+  <a class="call" href="tel:+201150501209">احجزي على التليفون</a>
+</section>
+ 
+<section class="end watch">
+  <img src="https://ahmedohmed.github.io/samples/elle-v7/img/flower.png" alt="" style="width:110px">
+  <a class="mark" href="tel:+201150501209" aria-label="elle، اتصلي بينا"><span>e</span><i></i><i></i><span>e</span></a>
+  <p class="salon">SALON</p>
+  <a class="call" href="tel:+201150501209">اتصلي دلوقتي</a>
+</section>
+ 
+<a class="call float off" href="tel:+201150501209">اتصلي واحجزي</a>
+<script>
+(function(){var f=document.querySelector('.float'),e=document.querySelector('.info');
+function u(){f.classList.toggle('off',scrollY<innerHeight*1.5||e.getBoundingClientRect().top<innerHeight*.8)}
+addEventListener('scroll',u,{passive:true});u()})();
+</script>
+<script>
+(function(){
+  /* المواعيد بتوقيت القاهرة */
+  function clock(){
+    var t=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()).split(':');
+    var m=+t[0]*60+ +t[1], open=m>=660&&m<1260;
+    document.getElementById('now').textContent=open?'فاتحين دلوقتي':'بنفتح الساعة ١١ الصبح';
+    document.querySelectorAll('.day b').forEach(function(b,i){b.classList.toggle('lit',open&&i<=Math.floor((m-660)/60))});
+  }
+  clock();setInterval(clock,60000);
+ 
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('m');
+ 
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}});
+  },{threshold:.45});
+  document.querySelectorAll('.watch').forEach(function(el){io.observe(el)});
+ 
+  var open=document.querySelector('.open'), serv=document.querySelector('.serv');
+  var a=open.querySelectorAll('.bar'), ring=serv.querySelector('.ring'), cards=ring.children, mx=0;
+  var txt=open.querySelector('.txt'), el=open.querySelector('.eleven'), hint=open.querySelector('.hint'), win=open.querySelector('.win');
+  var clamp=function(v){return Math.max(0,Math.min(1,v))};
+  var ease=function(v){v=clamp(v);return v*v*(3-2*v)};
+  var mix=function(x,y,t){return x+(y-x)*t};
+  function prog(sec){var r=sec.getBoundingClientRect();return clamp(-r.top/(r.height-sec.firstElementChild.offsetHeight))}
+  function put(b,x,y,w,h){b.style.transform='translate('+x+'px,'+y+'px) rotateY('+(x<innerWidth/2?28:-28)*(1+mx)+'deg)';b.style.width=w+'px';b.style.height=h+'px'}
+ 
+  function draw(){
+    var W=open.firstElementChild.offsetWidth, H=open.firstElementChild.offsetHeight;
+ 
+    /* ١١ بتتفتح على الوش */
+    var t=ease((prog(open)-.08)/.65);
+    var w=mix(24,5,t), half=mix(22,Math.min(W/2-12,330),t);
+    var y=mix(H*.24,H*.09,t), h=mix(H*.46,H*.57,t);
+    put(a[0],W/2-half-w/2,y,w,h);
+    put(a[1],W/2+half-w/2,y,w,h);
+    var box=win.getBoundingClientRect().width, side=t?Math.max(0,box/2-half):box/2;
+    win.style.clipPath='inset(0 '+side+'px)';
+    el.style.opacity=1-clamp(t*4);
+    hint.style.opacity=1-clamp(t*4);
+    txt.style.opacity=clamp((t-.6)/.4);
+ 
+    /* الحلقة بتلف مع النزول، وبتقف عند كل خدمة */
+    var q=prog(serv)*3, n=Math.min(2,Math.floor(q)), turn=(n+ease((q-n-.2)/.6))*90;
+    var r=ring.offsetWidth*.68;
+    ring.style.transform='translateZ('+(-r)+'px) rotateY('+(-turn+mx*8)+'deg)';
+    [].forEach.call(cards,function(c,i){
+      c.style.transform='rotateY('+i*90+'deg) translateZ('+r+'px)';
+      c.style.filter='brightness('+(.35+.65*Math.max(0,Math.cos((i*90-turn)*Math.PI/180)))+')';
+    });
+  }
+  var wait=false;
+  function queue(){if(!wait){wait=true;requestAnimationFrame(function(){wait=false;draw()})}}
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',queue);
+  addEventListener('pointermove',function(e){
+    mx=e.clientX/innerWidth-.5;
+    var st=document.documentElement.style;
+    st.setProperty('--ry',mx*16+'deg');
+    st.setProperty('--rx',(.5-e.clientY/innerHeight)*10+'deg');
+    queue();
+  },{passive:true});
+  draw();
+})();
+</script>
+</body>
+</html>
+ 
