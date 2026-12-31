@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أحمد بخيت — مصمم مواقع للمحلات · القاهرة</title>
+<meta name="description" content="صفحة عربية واحدة لمحلك: خدمات أو منيو بالأسعار، صور الشغل، العنوان والمواعيد، وزر واتساب. التسليم في 4 أيام عمل.">
+<meta name="theme-color" content="#e9ecea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#e9ecea;--ink:#101a2e;--blue:#1b359c;--white:#fbfcfb;--line:#101a2e26;--sign:"Aref Ruqaa",serif;--pad:clamp(20px,6vw,96px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--wall);color:var(--ink);font:300 18px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif;}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+h1,h2,h3{font-family:var(--sign);font-weight:700;line-height:1.35}
+h2{font-size:clamp(38px,5.6vw,80px);line-height:1.5;text-wrap:balance}
+.btn{display:inline-block;background:var(--blue);color:var(--white);text-decoration:none;font-weight:600;padding:14px 30px;border:0;border-radius:4px;transition:transform .3s,background .3s}
+.btn:hover{transform:translateY(-3px);background:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px var(--pad)}
+header b{font:700 28px var(--sign)}
+header .btn{padding:6px 18px}
+
+.hero{padding:clamp(24px,5vw,64px) var(--pad) 90px;display:grid;gap:48px;align-items:center}
+h1{font-size:clamp(46px,6.6vw,100px);line-height:1.4;text-wrap:balance}
+.hero p{max-width:34ch;margin-top:18px;font-size:20px}
+.hang{position:relative;padding-top:56px;transform-origin:50% 0;animation:swing 2.4s ease-out}
+.hang:before,.hang:after{content:"";position:absolute;top:0;height:58px;width:2px;background:var(--ink);right:18%}
+.hang:after{right:auto;left:18%}
+.plate{background:var(--blue);color:var(--white);border-radius:14px;padding:10px;box-shadow:0 30px 40px -28px #101a2e99}
+.plate>div{border:2px solid var(--white);border-radius:8px;min-height:230px;display:grid;place-content:center;text-align:center;padding:20px}
+#shop{font:700 clamp(40px,6vw,88px)/1.5 var(--sign);overflow-wrap:anywhere}
+label{display:block;margin:24px 0 8px;font-weight:600}
+input{width:100%;font:400 20px "IBM Plex Sans Arabic",sans-serif;padding:14px;border:0;border-bottom:2px solid var(--ink);background:var(--white);color:var(--ink)}
+.dots+label+input+.btn{margin-top:14px;width:100%;text-align:center}
+@keyframes swing{0%{transform:rotate(3deg)}30%{transform:rotate(-2deg)}55%{transform:rotate(1deg)}80%{transform:rotate(-.4deg)}100%{transform:none}}
+
+.street{background:var(--ink);color:var(--white);padding:90px 0 60px}
+.street>h2,.street>p{padding:0 var(--pad)}
+.shops{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding:56px var(--pad) 36px}
+.shop{display:flex;flex-direction:column;min-width:0;transition:transform .5s}
+@media(min-width:760px){.shops{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.shops{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1200px){.shop:nth-child(even){transform:translateY(36px)}}
+.shop .plate{box-shadow:none;margin-bottom:18px;padding:6px}
+.shop .plate>div{min-height:128px;padding:8px}
+.shop h3{font-size:25px;line-height:1.6;text-wrap:balance}
+.shop .plate span{font-size:14px}
+.phone{position:relative;aspect-ratio:390/800;border:8px solid #000;border-radius:38px;overflow:hidden;background:var(--white)}
+.phone iframe{position:absolute;top:0;left:0;width:390px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.7));pointer-events:none}
+.phone.live iframe{pointer-events:auto}
+.phone{cursor:pointer}
+.try{margin-top:14px;align-self:center;border:0;cursor:pointer;background:var(--white);color:var(--ink);font:600 15px "IBM Plex Sans Arabic",sans-serif;padding:8px 20px;border-radius:40px}
+.phone.live+.try{visibility:hidden}
+.open{margin-top:8px;text-align:center}
+.shop:hover .plate{background:#2745bd}
+
+.inside{padding:110px var(--pad)}
+.menu{list-style:none;margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr);column-gap:64px}
+.menu li{border-top:1px solid var(--line);padding:18px 0;font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.7;transition:color .3s,padding .4s}
+.menu li:hover{color:var(--blue);padding-inline-start:12px}
+
+.price{margin:0 var(--pad)}
+.price>div{padding:clamp(34px,6vw,80px) 20px}
+.price h2{font-size:clamp(34px,4.4vw,60px)}
+.num{font:700 clamp(88px,19vw,240px)/1.5 var(--sign);margin-bottom:.12em}
+.num small{font-size:max(24px,.18em);margin-inline-start:12px}
+.price p{margin-bottom:18px}
+.price .btn{background:var(--white);color:var(--blue)}
+
+.me{padding:110px var(--pad);display:grid;gap:44px;align-items:center}
+.me img{width:100%;max-width:360px;justify-self:center;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 6px 6px}
+.me p{margin:14px 0 28px;font-size:20px;max-width:36ch}
+footer{border-top:1px solid var(--line);padding:28px var(--pad) calc(100px + env(safe-area-inset-bottom));font-size:16px}
+.float[hidden]{display:none}
+.float{position:fixed;z-index:5;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;box-shadow:0 10px 30px -8px #000a}
+
+@media(min-width:900px){
+.hero{grid-template-columns:1.15fr 1fr}
+.me:has(img){grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:80px}
+.menu{grid-template-columns:repeat(2,minmax(0,1fr))}
+.float{right:auto;left:28px;bottom:28px}
+footer{padding-bottom:40px}
+}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,translate .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media(min-width:1200px){.js .shop.in:nth-child(even){transform:translateY(36px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1}}
+
+/* colour and motion */
+:root{--blue:#6a1fd0;--ink:#1d0b38;--wall:#fff6e9;--gold:#ffc21a;--pink:#e8285c;--teal:#08c4b2;--sc:#e8285c}
+header{background:var(--ink);color:#fff}
+.btn{border-radius:40px;background:var(--pink)}
+.btn:hover{background:var(--blue);transform:translateY(-4px) scale(1.03)}
+.hero{color:#fff;background:radial-gradient(circle at 15% 20%,#e8285c99,transparent 45%),radial-gradient(circle at 90% 85%,#08c4b277,transparent 45%),var(--ink);background-size:140% 140%;animation:sky 12s ease-in-out infinite alternate}
+@keyframes sky{to{background-position:100% 100%}}
+h1{color:var(--gold)}
+.hang:before,.hang:after{background:var(--gold)}
+.hang .plate{position:relative;background:var(--sc);padding:20px;transition:background .4s;box-shadow:0 0 60px -8px var(--sc)}
+.hang .plate:before{content:"";position:absolute;inset:3px;padding:13px;border-radius:12px;background:radial-gradient(circle,#fff3a6 3px,#ffc21a55 4px,transparent 6px) 0 0/13px 13px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:bulbs .9s steps(3) infinite}
+@keyframes bulbs{to{background-position:39px 0}}
+#shop{animation:pop .4s}
+@keyframes pop{from{transform:scale(.85)}}
+.dots{display:flex;gap:14px;justify-content:center;margin-top:20px}
+.dots button{width:40px;height:40px;border-radius:50%;border:3px solid #fff;background:var(--c);cursor:pointer;transition:transform .25s}
+.dots button:hover,.dots [aria-pressed=true]{transform:scale(1.25)}
+.tick{overflow:hidden;direction:ltr;background:var(--gold);color:var(--ink);font:700 30px/2.2 var(--sign);white-space:nowrap}
+.tick div{display:inline-flex;animation:run 22s linear infinite}
+.tick span{direction:rtl;padding:0 28px}
+@keyframes run{to{transform:translateX(-50%)}}
+.street{background:linear-gradient(160deg,#1d0b38,#4a148c)}
+.street>h2{color:var(--teal)}
+.shop{--a:#e8285c}.shop:nth-child(2){--a:#08a99a}.shop:nth-child(3){--a:#e06a00}.shop:nth-child(4){--a:#a22bc4}
+.shop .plate,.shop:hover .plate{background:var(--a);margin-bottom:0}
+.awn{height:30px;margin:6px 0 10px;background:repeating-linear-gradient(90deg,var(--a) 0 24px,#fff 24px 48px);-webkit-mask:radial-gradient(12px at 50% 0,#000 98%,#0000) 0 100%/24px 12px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat;mask:radial-gradient(12px at 50% 0,#000 98%,#0000) 0 100%/24px 12px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat}
+.phone{box-shadow:0 0 0 2px var(--a),0 24px 60px -20px var(--a);transition:transform .4s}
+.shop:hover .phone{transform:translateY(-8px) rotate(-1deg)}
+.menu li{border:0;border-radius:18px;padding:18px 26px;margin-bottom:16px;background:var(--a);color:#1d0b38;font-weight:600}
+.menu{column-gap:16px}
+.menu li:hover{color:#1d0b38;padding-inline-start:44px}
+.menu li:nth-child(4n+1){--a:#ffc21a}.menu li:nth-child(4n+2){--a:#4fe0d2}.menu li:nth-child(4n+3){--a:#ff9db4}.menu li:nth-child(4n){--a:#c9a9ff}
+.price.plate{background:var(--pink)}
+.num{color:var(--gold)}
+.price.in .num{animation:beat 1s .3s}
+@keyframes beat{40%{transform:scale(1.14) rotate(-3deg)}}
+.price .btn{color:var(--ink)}
+.price .btn:hover{color:#fff}
+.me{background:var(--gold);margin-top:100px}
+.me img{border:8px solid #fff}
+
+/* themes and language */
+header{flex-wrap:wrap}
+@media(max-width:599px){header>.btn{display:none}}
+.tools{display:flex;gap:8px;margin-inline-start:auto}
+.tools button{background:none;color:inherit;border:1.5px solid currentColor;border-radius:30px;font:600 14px "IBM Plex Sans Arabic",sans-serif;padding:4px 12px;cursor:pointer}
+html[lang=en] h1{font-size:clamp(40px,5.4vw,84px)}
+.tick span{direction:inherit;unicode-bidi:isolate}
+[data-theme=light] header{background:#fff6e9;color:#1d0b38}
+[data-theme=light] .hero{color:#1d0b38;background-color:#fff6e9}
+[data-theme=light] h1{color:#6a1fd0}
+[data-theme=light] .hang:before,[data-theme=light] .hang:after{background:#1d0b38}
+[data-theme=light] .dots button{border-color:#1d0b38}
+[data-theme=light] input{border-bottom-color:#1d0b38}
+[data-theme=light] .street{background:linear-gradient(160deg,#eadcff,#d5f7f1);color:#1d0b38}
+[data-theme=light] .street>h2{color:#6a1fd0}
+[data-theme=dark] body{background:#130724;color:#f7efff}
+[data-theme=dark] .me{background:#2a1252}
+[data-theme=dark] footer{border-color:#fff3}
+[data-theme=dark] input{background:#fff}
+</style>
+</head>
+<body>
+<header><b>أحمد بخيت</b><span class="tools"><button type="button" id="lang">English</button><button type="button" id="mode">داكن</button></span><a class="btn wa" href="https://wa.me/201227321252">كلّمني على واتساب</a></header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>محلك ليه يافطة في الشارع، بس على الموبايل مالوش حاجة.</h1>
+    <p>أنا أحمد، بصمم لمحلك صفحة شكلها يليق بيه: الزبون يشوف شغلك وأسعارك، ويكلمك على واتساب من نفس الصفحة.</p>
+  </div>
+  <div>
+    <div class="hang"><div class="plate"><div><div id="shop" aria-live="polite">اسم محلك هنا</div></div></div></div>
+    <div class="dots" role="group" aria-label="لون اليافطة"><button type="button" style="--c:#e8285c" aria-label="أحمر" aria-pressed="true"></button><button type="button" style="--c:#08897d" aria-label="تركواز" aria-pressed="false"></button><button type="button" style="--c:#6a1fd0" aria-label="بنفسجي" aria-pressed="false"></button><button type="button" style="--c:#c25400" aria-label="برتقالي" aria-pressed="false"></button></div>
+    <label for="name">جرّب، اكتب اسم محلك</label>
+    <input id="name" maxlength="28" autocomplete="organization" placeholder="مثلاً: صالون الأمير">
+    <a class="btn wa" id="heroWa" href="https://wa.me/201227321252">ابعتلي اسم المحل على واتساب</a>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div><span>باربرشوب</span><span>صالون تجميل</span><span>عيادة</span><span>جيم</span><span>مطعم</span><span>حلواني</span><span>صيدلية</span><span>باربرشوب</span><span>صالون تجميل</span><span>عيادة</span><span>جيم</span><span>مطعم</span><span>حلواني</span><span>صيدلية</span><span>باربرشوب</span><span>صالون تجميل</span><span>عيادة</span><span>جيم</span><span>مطعم</span><span>حلواني</span><span>صيدلية</span><span>باربرشوب</span><span>صالون تجميل</span><span>عيادة</span><span>جيم</span><span>مطعم</span><span>حلواني</span><span>صيدلية</span></div></div>
+<section class="street" id="work">
+  <h2>اتفرّج على شغلي</h2>
+  <p>صفحات حقيقية شغالة. اسحب بينها، ودوس على أي موبايل وقلّب فيه.</p>
+  <div class="shops">
+    <article class="shop rv">
+      <div class="plate"><div><h3>زين صالون</h3><span>باربرشوب في مصر الجديدة</span></div></div>
+      <div class="awn"></div>
+      <div class="phone"><iframe src="https://ahmedohmed.github.io/samples/zain/" title="صفحة زين صالون" loading="lazy"></iframe></div>
+      <button class="try" type="button">قلّب في الصفحة</button>
+      <a class="open" href="https://ahmedohmed.github.io/samples/zain/" target="_blank" rel="noopener">افتحها كاملة</a>
+    </article>
+    <article class="shop rv">
+      <div class="plate"><div><h3>ميرا بيوتي كلينيك</h3><span>مركز تجميل في مدينة نصر</span></div></div>
+      <div class="awn"></div>
+      <div class="phone"><iframe src="https://ahmedohmed.github.io/samples/mira/" title="صفحة ميرا بيوتي كلينيك" loading="lazy"></iframe></div>
+      <button class="try" type="button">قلّب في الصفحة</button>
+      <a class="open" href="https://ahmedohmed.github.io/samples/mira/" target="_blank" rel="noopener">افتحها كاملة</a>
+    </article>
+    <article class="shop rv">
+      <div class="plate"><div><h3>كيف كنافة على الفحم</h3><span>حلويات شرقية في مدينة نصر</span></div></div>
+      <div class="awn"></div>
+      <div class="phone"><iframe src="https://ahmedohmed.github.io/samples/knafeh/" title="صفحة كيف كنافة على الفحم" loading="lazy"></iframe></div>
+      <button class="try" type="button">قلّب في الصفحة</button>
+      <a class="open" href="https://ahmedohmed.github.io/samples/knafeh/" target="_blank" rel="noopener">افتحها كاملة</a>
+    </article>
+    <article class="shop rv">
+      <div class="plate"><div><h3 dir="ltr">Elle Beauty Salon</h3><span>صالون تجميل في مصر الجديدة</span></div></div>
+      <div class="awn"></div>
+      <div class="phone"><iframe src="https://ahmedohmed.github.io/samples/elle/" title="صفحة Elle Beauty Salon" loading="lazy"></iframe></div>
+      <button class="try" type="button">قلّب في الصفحة</button>
+      <a class="open" href="https://ahmedohmed.github.io/samples/elle/" target="_blank" rel="noopener">افتحها كاملة</a>
+    </article>
+  </div>
+</section>
+
+<section class="inside">
+  <h2>صفحة واحدة، فيها محلك كله</h2>
+  <ul class="menu">
+    <li class="rv">خدماتك أو المنيو بالأسعار</li>
+    <li class="rv">صور شغلك</li>
+    <li class="rv">العنوان والمواعيد</li>
+    <li class="rv">زر واتساب للحجز أو الطلب</li>
+    <li class="rv">تظهر لما حد يدوّر على محلك على جوجل</li>
+    <li class="rv">عربي، وبتفتح بسرعة على الموبايل</li>
+  </ul>
+</section>
+
+<section class="price plate rv" id="price">
+  <div>
+    <h2 id="offerTitle">أول 5 عملاء</h2>
+    <div class="num"><span id="num">1,500</span><small>جنيه</small></div>
+    <p id="offerText">العرض مفتوح لحد 7 يناير 2027، وبعد كده السعر 2,500 جنيه.</p>
+    <p>وصفحتك بتتسلّم في 4 أيام عمل.</p>
+    <a class="btn wa" id="priceWa" data-msg="أهلاً أحمد، عايز أعرف لو عرض الـ1,500 لسه متاح لمحلي." href="https://wa.me/201227321252">اسأل لو العرض لسه متاح</a>
+  </div>
+</section>
+
+<section class="me">
+  <img src="https://ahmedohmed.github.io/samples/assets/ahmed.jpg" alt="أحمد بخيت" loading="lazy" onerror="this.remove()">
+  <div>
+    <h2>ابعتلي، ونتكلم عن محلك</h2>
+    <p>قولّي اسم المحل وبتبيع أو بتقدّم إيه، ونبدأ من هناك.</p>
+    <a class="btn wa" href="https://wa.me/201227321252">كلِّمني على <bdi dir="ltr">01227321252</bdi></a>
+  </div>
+</section>
+</main>
+
+<footer>أحمد بخيت — مصمم مواقع للمحلات · القاهرة<br><span lang="en" dir="ltr">One page. Your whole shop.</span></footer>
+<a class="btn wa float" href="https://wa.me/201227321252">ابعتلي على واتساب</a>
+
+<script>
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+const link=m=>'https://wa.me/201227321252?text='+encodeURIComponent(m);
+const hello='أهلاً أحمد، عايز صفحة لمحلي.';
+all('.wa').forEach(a=>a.href=link(a.dataset.msg||hello));
+
+if(Date.now()>=Date.parse('2027-01-08T00:00:00+02:00')){
+  $('#offerTitle').textContent='سعر الصفحة';
+  $('#num').textContent='2,500';
+  $('#offerText').remove();
+  const b=$('#priceWa');b.textContent='اطلب صفحتك';b.href=link(hello);
+}
+
+all('.dots button').forEach(b=>b.onclick=()=>{
+  all('.dots button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('.hang').style.setProperty('--sc',b.style.getPropertyValue('--c'));
+});
+$('#name').addEventListener('input',()=>{const t=$('#shop');t.style.animation='none';t.offsetWidth;t.style.animation=''});
+const fit=new ResizeObserver(es=>es.forEach(e=>e.target.style.setProperty('--s',e.contentRect.width/390)));
+all('.phone').forEach(p=>{
+  fit.observe(p);
+  p.onclick=p.nextElementSibling.onclick=()=>{all('.phone').forEach(x=>x.classList.remove('live'));p.classList.add('live')};
+  p.addEventListener('mouseleave',()=>p.classList.remove('live'));
+});
+
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  all('.rv').forEach(el=>io.observe(el));
+  // the floating button steps aside while the hero button is on screen
+  new IntersectionObserver(([e])=>$('.float').hidden=e.isIntersecting).observe($('#heroWa'));
+}
+
+const EN={"أحمد بخيت": "Ahmed Bakhet", "كلّمني على واتساب": "WhatsApp me", "محلك ليه يافطة في الشارع، بس على الموبايل مالوش حاجة.": "Your shop has a sign on the street, but nothing on mobile.", "أنا أحمد، بصمم لمحلك صفحة شكلها يليق بيه: الزبون يشوف شغلك وأسعارك، ويكلمك على واتساب من نفس الصفحة.": "I’m Ahmed. I design a page that does your shop justice: customers see your work and prices, and message you on WhatsApp from the same page.", "جرّب، اكتب اسم محلك": "Try it: type your shop’s name", "ابعتلي اسم المحل على واتساب": "Send me the name on WhatsApp", "اسم محلك هنا": "Your shop", "باربرشوب": "Barbershops", "صالون تجميل": "Beauty salons", "عيادة": "Clinics", "جيم": "Gyms", "مطعم": "Restaurants", "حلواني": "Sweet shops", "صيدلية": "Pharmacies", "اتفرّج على شغلي": "See my work", "صفحات حقيقية شغالة. اسحب بينها، ودوس على أي موبايل وقلّب فيه.": "Real, live pages. Swipe between them, tap any phone and browse.", "زين صالون": "Zain Salon", "باربرشوب في مصر الجديدة": "Barbershop in Heliopolis", "ميرا بيوتي كلينيك": "Mira Beauty Clinic", "مركز تجميل في مدينة نصر": "Beauty center in Nasr City", "كيف كنافة على الفحم": "Keif Konafa (charcoal-baked)", "حلويات شرقية في مدينة نصر": "Oriental sweets in Nasr City", "صالون تجميل في مصر الجديدة": "Beauty salon in Heliopolis", "قلّب في الصفحة": "Browse the page", "افتحها كاملة": "Open full page", "صفحة واحدة، فيها محلك كله": "One page, your whole shop", "خدماتك أو المنيو بالأسعار": "Your services or menu, with prices", "صور شغلك": "Photos of your work", "العنوان والمواعيد": "Address and opening hours", "زر واتساب للحجز أو الطلب": "WhatsApp button to book or order", "تظهر لما حد يدوّر على محلك على جوجل": "Shows up when someone searches for your shop on Google", "عربي، وبتفتح بسرعة على الموبايل": "In Arabic, and fast on mobile", "أول 5 عملاء": "First 5 clients", "سعر الصفحة": "Page price", "جنيه": "EGP", "العرض مفتوح لحد 7 يناير 2027، وبعد كده السعر 2,500 جنيه.": "Offer open until 7 January 2027. After that the price is 2,500 EGP.", "وصفحتك بتتسلّم في 4 أيام عمل.": "Your page is delivered in 4 working days.", "اسأل لو العرض لسه متاح": "Ask if the offer is still open", "اطلب صفحتك": "Order your page", "ابعتلي، ونتكلم عن محلك": "Message me, let’s talk about your shop", "قولّي اسم المحل وبتبيع أو بتقدّم إيه، ونبدأ من هناك.": "Tell me your shop’s name and what you sell or offer, and we’ll start from there.", "كلِّمني على": "WhatsApp", "أحمد بخيت — مصمم مواقع للمحلات · القاهرة": "Ahmed Bakhet — websites for shops · Cairo", "ابعتلي على واتساب": "Message me on WhatsApp", "مثلاً: صالون الأمير": "e.g. Al Amir Salon"};
+let lang='ar';
+const T=a=>lang==='en'?(EN[a]||a):a;
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode;if(!n.parentElement.closest('script,#shop,.tools')&&n.data.trim())nodes.push(n)}
+function words(){
+  const v=$('#name').value.trim();
+  $('#shop').textContent=v||T('اسم محلك هنا');
+  const hi=lang==='en'?'Hi Ahmed, I want a page for my shop':'أهلاً أحمد، عايز صفحة لمحلي';
+  all('.wa').forEach(a=>a.href=link(a.id==='heroWa'&&v?hi+': '+v:a.id==='priceWa'&&a.textContent.trim()!==T('اطلب صفحتك')?(lang==='en'?'Hi Ahmed, is the 1,500 EGP offer still open?':a.dataset.msg):hi+'.'));
+}
+function setLang(l){
+  lang=l;const d=document.documentElement;d.lang=l;d.dir=l==='en'?'ltr':'rtl';
+  nodes.forEach(n=>{n.ar??=n.data.trim();n.data=' '+T(n.ar)+' '});
+  $('#name').placeholder=T('مثلاً: صالون الأمير');
+  $('#lang').textContent=l==='en'?'عربي':'English';
+  themeLabel();words();
+}
+const theme=()=>document.documentElement.dataset.theme;
+function themeLabel(){$('#mode').textContent=theme()==='dark'?(lang==='en'?'Light':'فاتح'):(lang==='en'?'Dark':'داكن')}
+document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+$('#mode').onclick=()=>{document.documentElement.dataset.theme=theme()==='dark'?'light':'dark';themeLabel()};
+$('#lang').onclick=()=>setLang(lang==='ar'?'en':'ar');
+$('#name').addEventListener('input',words);
+themeLabel();words();
+</script>
+</body>
+</html>
